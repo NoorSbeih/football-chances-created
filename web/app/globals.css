@@ -1,0 +1,115 @@
+:root {
+  --bg: #eef1f4;
+  --ink: #1a2330;
+  --muted: #3e4c5e;
+  --rule: #1d4e89;
+  --index: #1d4e89;
+  --focus: #1d4e89;
+  --space: 8px;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12161c;
+    --ink: #e7ebf0;
+    --muted: #b7c2ce;
+    --rule: #8eb4e0;
+    --index: #8eb4e0;
+    --focus: #8eb4e0;
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-text), "Segoe UI", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.cover {
+  max-width: 40rem;
+  margin-inline: auto;
+  padding: calc(var(--space) * 8) calc(var(--space) * 3) calc(var(--space) * 10);
+}
+
+.kicker {
+  margin: 0 0 calc(var(--space) * 2);
+  color: var(--muted);
+  font-family: var(--font-index), ui-monospace, monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.claim {
+  margin: calc(var(--space) * 3) 0 0;
+  padding-inline-start: calc(var(--space) * 2);
+  border-inline-start: 4px solid var(--rule);
+  font-size: 1.25rem;
+  line-height: 1.45;
+}
+
+.questions {
+  margin: calc(var(--space) * 5) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.questions li {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  gap: calc(var(--space) * 2);
+  margin-top: calc(var(--space) * 3);
+}
+
+.questions li:first-child {
+  margin-top: 0;
+}
+
+.index {
+  color: var(--index);
+  font-family: var(--font-index), ui-monospace, monospace;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.questions h2 {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.questions p {
+  margin: var(--space) 0 0;
+  color: var(--muted);
+}
+
+.status {
+  margin: calc(var(--space) * 6) 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}

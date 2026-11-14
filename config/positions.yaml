@@ -1,0 +1,55 @@
+# StatsBomb position name → study group.
+# Left Midfield and Right Midfield stay in CM until Phase 1 looks at their
+# pass maps. In 2015/16 many of those spells are wide players in a 4-4-2.
+# Goalkeepers are mapped so a missing name fails loudly, then excluded.
+groups:
+  CB:
+    label: Centre-backs
+    positions:
+      - Center Back
+      - Left Center Back
+      - Right Center Back
+  FB:
+    label: Fullbacks
+    positions:
+      - Left Back
+      - Right Back
+      - Left Wing Back
+      - Right Wing Back
+  DM:
+    label: Defensive midfielders
+    positions:
+      - Center Defensive Midfield
+      - Left Defensive Midfield
+      - Right Defensive Midfield
+  CM:
+    label: Central midfielders
+    positions:
+      - Center Midfield
+      - Left Center Midfield
+      - Right Center Midfield
+      - Left Midfield
+      - Right Midfield
+  AM:
+    label: Attacking midfielders
+    positions:
+      - Center Attacking Midfield
+      - Left Attacking Midfield
+      - Right Attacking Midfield
+  W:
+    label: Wingers
+    positions:
+      - Left Wing
+      - Right Wing
+  ST:
+    label: Strikers
+    positions:
+      - Center Forward
+      - Left Center Forward
+      - Right Center Forward
+      - Secondary Striker
+  GK:
+    label: Goalkeepers
+    excluded: true
+    positions:
+      - Goalkeeper

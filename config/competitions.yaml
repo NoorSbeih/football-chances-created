@@ -1,0 +1,33 @@
+# IDs checked against StatsBomb open data competitions.json on 2026-11-14.
+# Premier League 2015/16 and WSL 2020/21 were already confirmed in PLAN.md on 2026-11-10.
+competitions:
+  pl2015:
+    name: Premier League 2015/16
+    competition_id: 2
+    season_id: 27
+    role: main
+    frames: false
+  wsl2020:
+    name: FA Women's Super League 2020/21
+    competition_id: 37
+    season_id: 90
+    role: replication
+    frames: false
+  wc2022:
+    name: FIFA World Cup 2022
+    competition_id: 43
+    season_id: 106
+    role: frames
+    frames: true
+  euro2020:
+    name: UEFA Euro 2020
+    competition_id: 55
+    season_id: 43
+    role: frames
+    frames: true
+  euro2024:
+    name: UEFA Euro 2024
+    competition_id: 55
+    season_id: 282
+    role: frames
+    frames: true
