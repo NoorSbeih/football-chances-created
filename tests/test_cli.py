@@ -9,14 +9,15 @@ def test_help_names_the_program(capsys: pytest.CaptureFixture[str]) -> None:
     assert "chances-created" in captured.out
 
 
-def test_build_checks_the_competition_and_does_not_download(
-    capsys: pytest.CaptureFixture[str],
-) -> None:
-    main(["build", "--competition", "pl2015"])
-    captured = capsys.readouterr()
-    assert "Premier League 2015/16" in captured.out
-    assert "Phase 1" in captured.out
-    assert "Nothing was downloaded" in captured.out
+def test_build_runs_the_flow(monkeypatch: pytest.MonkeyPatch) -> None:
+    seen: dict[str, str] = {}
+
+    def fake_flow(competition: str) -> None:
+        seen["competition"] = competition
+
+    monkeypatch.setattr("chances_created.flows.build_flow", fake_flow)
+    main(["build", "--competition", "wsl2020"])
+    assert seen == {"competition": "wsl2020"}
 
 
 def test_unknown_competition_exits(capsys: pytest.CaptureFixture[str]) -> None:

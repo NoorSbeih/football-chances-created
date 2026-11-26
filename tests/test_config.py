@@ -34,7 +34,9 @@ def test_position_map_follows_the_plan_and_excludes_goalkeepers() -> None:
         "Left Wing Back",
         "Right Wing Back",
     )
-    assert "Left Midfield" in groups["CM"].positions
+    assert "Left Midfield" in groups["W"].positions
+    assert "Right Midfield" in groups["W"].positions
+    assert "Left Center Midfield" in groups["CM"].positions
     assert groups["GK"].excluded is True
     assert position_group_for("Right Wing").key == "W"
     assert position_group_for("Goalkeeper").excluded is True
@@ -54,4 +56,6 @@ def test_study_thresholds_are_the_locked_ones() -> None:
     assert (study.xt_grid_x, study.xt_grid_y) == (16, 12)
     assert study.xt_convergence == 1e-6
     assert study.xt_failed_action_value == 0
+    assert study.xt_min_actions == 100
     assert study.bootstrap_draws == 2000
+    assert study.receiver_min_receptions == 20

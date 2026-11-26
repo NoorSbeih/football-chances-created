@@ -2,7 +2,7 @@
 
 Chances created counts the last pass before a shot. This study rebuilds Premier League 2015/16 from StatsBomb open data and tests whether that count describes creativity, and for which positions it fails.
 
-The four questions are quality, coverage, stability, and dependence. None of them has an answer yet. This repository is the Phase 0 scaffold: the package, the locked thresholds, and a cover page. Extract starts in Phase 1. See [PLAN.md](PLAN.md).
+The four questions are quality, coverage, stability, and dependence. The Premier League 2015/16 answers, and which of them carried to the WSL, are in [docs/findings.md](docs/findings.md). See [PLAN.md](PLAN.md).
 
 Built by Noor Sbeih. MIT licence. The data is free.
 
@@ -19,7 +19,7 @@ npm ci
 npm run dev
 ```
 
-`chances-created build` reads `config/competitions.yaml` and stops. It does not download events. Parquet and the DuckDB file are gitignored.
+The first `chances-created build --competition pl2015` downloads that season, loads `raw`, and builds minutes, key passes, the rest of the chain, the expected-threat grid, and the analysis. It prints the key-pass check, any team whose minutes are not 11 times the match length, whether possession xG credited to the shooters matches the match's shot xG, the top 20 chances created per 90, whether the grid rises toward the goal, and the correlations with their intervals. The grid is also written to `web/public/data/xt/pl2015.json`. The written answers are in `docs/findings.md`. A later build prints `cache hit, skipped HTTP`. Parquet and `data/chances_created.duckdb` are gitignored. WSL 2020/21 is `--competition wsl2020`.
 
 ```powershell
 ruff check .

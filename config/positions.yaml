@@ -1,7 +1,21 @@
 # StatsBomb position name → study group.
-# Left Midfield and Right Midfield stay in CM until Phase 1 looks at their
-# pass maps. In 2015/16 many of those spells are wide players in a 4-4-2.
 # Goalkeepers are mapped so a missing name fails loudly, then excluded.
+#
+# Left Midfield and Right Midfield are wingers here, not central midfielders.
+# Premier League 2015/16 pass starts (event frame; shot median x is 104.6,
+# so the team is attacking towards x = 120):
+#   Left Midfield          n=10490  median x 76.8  median |y-40| 26.5  wide 0.61
+#   Left Wing              n=18475  median x 78.6  median |y-40| 25.0  wide 0.58
+#   Left Center Midfield   n=19709  median x 62.9  median |y-40| 16.8  wide 0.35
+#   Right Midfield         n=10450  median x 77.5  median |y-40| 27.1  wide 0.63
+#   Right Wing             n=18712  median x 78.8  median |y-40| 25.3  wide 0.58
+#   Right Center Midfield  n=19726  median x 63.5  median |y-40| 17.5  wide 0.37
+# Wide is the share of passes with y <= 18 or y >= 62.
+# In WSL 2020/21 the same two names are as wide as the wingers but about ten
+# yards deeper (Left Midfield median x 67.8, Left Wing 78.9). One mapping is
+# used for both seasons, and it follows the main sample.
+# Secondary Striker is unused in both seasons and stays in ST so a later
+# season does not arrive as an unknown name.
 groups:
   CB:
     label: Centre-backs
@@ -28,8 +42,6 @@ groups:
       - Center Midfield
       - Left Center Midfield
       - Right Center Midfield
-      - Left Midfield
-      - Right Midfield
   AM:
     label: Attacking midfielders
     positions:
@@ -41,6 +53,8 @@ groups:
     positions:
       - Left Wing
       - Right Wing
+      - Left Midfield
+      - Right Midfield
   ST:
     label: Strikers
     positions:

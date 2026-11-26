@@ -50,7 +50,9 @@ class Study:
     xt_pitch_width: int
     xt_convergence: float
     xt_failed_action_value: float
+    xt_min_actions: int
     bootstrap_draws: int
+    receiver_min_receptions: int
 
 
 def _load(path: Path) -> dict:
@@ -137,6 +139,7 @@ def load_study(config_path: Path = STUDY_PATH) -> Study:
     sca = _require_mapping(document, "sca", config_path)
     xt = _require_mapping(document, "xt", config_path)
     analysis = _require_mapping(document, "analysis", config_path)
+    receiver = _require_mapping(document, "receiver", config_path)
     dead_ball = key_pass.get("dead_ball_types")
     if not isinstance(dead_ball, list) or not dead_ball:
         raise ConfigError("study.yaml key_pass.dead_ball_types must be a list")
@@ -156,12 +159,26 @@ def load_study(config_path: Path = STUDY_PATH) -> Study:
         xt_pitch_width=int(xt["pitch_width"]),
         xt_convergence=float(xt["convergence"]),
         xt_failed_action_value=float(xt["failed_action_value"]),
+        xt_min_actions=int(xt["min_actions"]),
         bootstrap_draws=int(analysis["bootstrap_draws"]),
+        receiver_min_receptions=int(receiver["min_receptions"]),
     )
 
 
 def raw_dir(root: Path, competition_key: str) -> Path:
     return root / "data" / "raw" / competition_key
+
+
+def matches_path(root: Path, competition_key: str) -> Path:
+    return raw_dir(root, competition_key) / "matches.parquet"
+
+
+def events_dir(root: Path, competition_key: str) -> Path:
+    return raw_dir(root, competition_key) / "events"
+
+
+def lineups_dir(root: Path, competition_key: str) -> Path:
+    return raw_dir(root, competition_key) / "lineups"
 
 
 def database_path(root: Path) -> Path:

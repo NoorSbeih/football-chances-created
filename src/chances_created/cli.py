@@ -1,4 +1,4 @@
-"""Command-line entry point. The pipeline itself starts in Phase 1."""
+"""Command-line entry point."""
 
 import argparse
 import sys
@@ -14,7 +14,7 @@ def main(argv: list[str] | None = None) -> None:
     sub = parser.add_subparsers(dest="command")
     build = sub.add_parser(
         "build",
-        help="Extract, load, transform, fit xT, analyse, and export a competition.",
+        help="Extract, load, and check one competition. Later phases extend this.",
     )
     build.add_argument(
         "--competition",
@@ -24,11 +24,13 @@ def main(argv: list[str] | None = None) -> None:
     args = parser.parse_args(argv)
     if args.command == "build":
         try:
-            spec = get_competition(args.competition)
+            get_competition(args.competition)
         except ConfigError as exc:
             print(str(exc), file=sys.stderr)
             raise SystemExit(2) from exc
-        print(f"{spec.name}: extract starts in Phase 1. Nothing was downloaded.")
+        from chances_created.flows import build_flow
+
+        build_flow(competition=args.competition)
         return
     parser.print_help()
 

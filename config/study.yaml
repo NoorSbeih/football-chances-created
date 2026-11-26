@@ -24,5 +24,12 @@ xt:
   pitch_width: 80
   convergence: 1.0e-6
   failed_action_value: 0
+  # Compared across fits only when a cell has at least this many shots,
+  # completed moves, and failed passes, in that half and in the full season.
+  min_actions: 100
 analysis:
   bootstrap_draws: 2000
+receiver:
+  # A receiver's shot rate is only used once they have this many receptions
+  # in the box, so one touch cannot define it.
+  min_receptions: 20
