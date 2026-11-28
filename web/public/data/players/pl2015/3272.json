@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3272,
+  "name": "Oriol Romeu Vidal",
+  "team": "Southampton",
+  "minutes": 1742.4,
+  "primary_minutes": 1170.7,
+  "group": "DM",
+  "group_label": "Defensive midfielders",
+  "peers": 27,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.258069,
+      "percentile": 19
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 4.766204,
+      "percentile": 81
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.768743,
+      "percentile": 70
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.53812,
+      "percentile": 59
+    }
+  ]
+}

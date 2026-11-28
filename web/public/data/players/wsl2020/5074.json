@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 5074,
+  "name": "Shelina Laura Zadorsky",
+  "team": "Tottenham Hotspur Women",
+  "minutes": 1942.6,
+  "primary_minutes": 1942.6,
+  "group": "CB",
+  "group_label": "Centre-backs",
+  "peers": 25,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.123504,
+      "percentile": 20
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 2.270195,
+      "percentile": 52
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.0,
+      "percentile": 6
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.092661,
+      "percentile": 20
+    }
+  ]
+}

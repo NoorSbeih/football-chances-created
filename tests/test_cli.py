@@ -20,6 +20,13 @@ def test_build_runs_the_flow(monkeypatch: pytest.MonkeyPatch) -> None:
     assert seen == {"competition": "wsl2020"}
 
 
+def test_export_unknown_competition_exits(capsys: pytest.CaptureFixture[str]) -> None:
+    with pytest.raises(SystemExit) as exc:
+        main(["export", "--competition", "laliga"])
+    assert exc.value.code == 2
+    assert "laliga" in capsys.readouterr().err
+
+
 def test_unknown_competition_exits(capsys: pytest.CaptureFixture[str]) -> None:
     with pytest.raises(SystemExit) as exc:
         main(["build", "--competition", "laliga"])

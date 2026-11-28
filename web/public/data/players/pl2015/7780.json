@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 7780,
+  "name": "Lucas Pezzini Leiva",
+  "team": "Liverpool",
+  "minutes": 2098.7,
+  "primary_minutes": 1363.0,
+  "group": "DM",
+  "group_label": "Defensive midfielders",
+  "peers": 27,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.595453,
+      "percentile": 96
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 4.88614,
+      "percentile": 85
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.660289,
+      "percentile": 56
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.122492,
+      "percentile": 93
+    }
+  ]
+}

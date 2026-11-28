@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3501,
+  "name": "Philippe Coutinho Correia",
+  "team": "Liverpool",
+  "minutes": 2112.6,
+  "primary_minutes": 1415.0,
+  "group": "W",
+  "group_label": "Wingers",
+  "peers": 54,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.460584,
+      "percentile": 96
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 7.187029,
+      "percentile": 94
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 3.75252,
+      "percentile": 65
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 2.226071,
+      "percentile": 85
+    }
+  ]
+}

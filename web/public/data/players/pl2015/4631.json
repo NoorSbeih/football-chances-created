@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 4631,
+  "name": "Leon Britton",
+  "team": "Swansea City",
+  "minutes": 1615.2,
+  "primary_minutes": 1391.3,
+  "group": "DM",
+  "group_label": "Defensive midfielders",
+  "peers": 27,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.21119,
+      "percentile": 11
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 2.975573,
+      "percentile": 41
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.388118,
+      "percentile": 30
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.258745,
+      "percentile": 11
+    }
+  ]
+}

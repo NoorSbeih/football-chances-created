@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 4746,
+  "name": "Younes Kaboul",
+  "team": "Sunderland",
+  "minutes": 2155.4,
+  "primary_minutes": 2155.4,
+  "group": "CB",
+  "group_label": "Centre-backs",
+  "peers": 59,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.12342,
+      "percentile": 3
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 1.419707,
+      "percentile": 27
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.334049,
+      "percentile": 93
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.250536,
+      "percentile": 88
+    }
+  ]
+}

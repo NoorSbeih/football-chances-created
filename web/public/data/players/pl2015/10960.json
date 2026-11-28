@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 10960,
+  "name": "Jamie Vardy",
+  "team": "Leicester City",
+  "minutes": 3342.7,
+  "primary_minutes": 3342.7,
+  "group": "ST",
+  "group_label": "Strikers",
+  "peers": 33,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.18297,
+      "percentile": 30
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 1.319301,
+      "percentile": 52
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 2.369356,
+      "percentile": 91
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.103905,
+      "percentile": 73
+    }
+  ]
+}

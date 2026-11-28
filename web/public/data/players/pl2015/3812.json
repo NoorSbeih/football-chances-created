@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3812,
+  "name": "Christian Fuchs",
+  "team": "Leicester City",
+  "minutes": 2904.2,
+  "primary_minutes": 2872.2,
+  "group": "FB",
+  "group_label": "Fullbacks",
+  "peers": 54,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.430007,
+      "percentile": 74
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 7.896522,
+      "percentile": 94
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 1.942795,
+      "percentile": 85
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.472764,
+      "percentile": 98
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 40123,
+  "name": "Robert Huth",
+  "team": "Leicester City",
+  "minutes": 3385.4,
+  "primary_minutes": 3385.4,
+  "group": "CB",
+  "group_label": "Centre-backs",
+  "peers": 59,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.225706,
+      "percentile": 41
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 0.531689,
+      "percentile": 2
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.053169,
+      "percentile": 22
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.026584,
+      "percentile": 10
+    }
+  ]
+}

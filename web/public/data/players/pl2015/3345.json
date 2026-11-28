@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3345,
+  "name": "Charlie Daniels",
+  "team": "AFC Bournemouth",
+  "minutes": 3521.4,
+  "primary_minutes": 3521.4,
+  "group": "FB",
+  "group_label": "Fullbacks",
+  "peers": 54,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.33774,
+      "percentile": 43
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 5.316009,
+      "percentile": 59
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 1.507906,
+      "percentile": 69
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.920078,
+      "percentile": 78
+    }
+  ]
+}

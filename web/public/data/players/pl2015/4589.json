@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 4589,
+  "name": "Séamus Coleman",
+  "team": "Everton",
+  "minutes": 2553.9,
+  "primary_minutes": 2493.6,
+  "group": "FB",
+  "group_label": "Fullbacks",
+  "peers": 54,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.40331,
+      "percentile": 63
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 4.836408,
+      "percentile": 44
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 1.263241,
+      "percentile": 41
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.541389,
+      "percentile": 37
+    }
+  ]
+}

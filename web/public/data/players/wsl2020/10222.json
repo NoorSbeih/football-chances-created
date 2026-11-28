@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 10222,
+  "name": "Jonna Ann-Charlotte Andersson",
+  "team": "Chelsea FCW",
+  "minutes": 1651.5,
+  "primary_minutes": 1651.5,
+  "group": "FB",
+  "group_label": "Fullbacks",
+  "peers": 24,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.701679,
+      "percentile": 83
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 6.593949,
+      "percentile": 75
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 2.179818,
+      "percentile": 83
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.362386,
+      "percentile": 92
+    }
+  ]
+}

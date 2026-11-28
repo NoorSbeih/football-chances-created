@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3343,
+  "name": "Dan Gosling",
+  "team": "AFC Bournemouth",
+  "minutes": 2632.2,
+  "primary_minutes": 1764.6,
+  "group": "CM",
+  "group_label": "Central midfielders",
+  "peers": 6,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.254739,
+      "percentile": 67
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 2.550191,
+      "percentile": 33
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 1.326099,
+      "percentile": 50
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.816061,
+      "percentile": 33
+    }
+  ]
+}

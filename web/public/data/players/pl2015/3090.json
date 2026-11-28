@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3090,
+  "name": "Nicolás Hernán Otamendi",
+  "team": "Manchester City",
+  "minutes": 2842.8,
+  "primary_minutes": 2842.8,
+  "group": "CB",
+  "group_label": "Centre-backs",
+  "peers": 59,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.353376,
+      "percentile": 75
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 2.880976,
+      "percentile": 86
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.158295,
+      "percentile": 64
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.126636,
+      "percentile": 47
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "group": "CM",
+  "label": "Central midfielders",
+  "players": [
+    {
+      "id": 3304,
+      "name": "Harry Arter",
+      "team": "AFC Bournemouth",
+      "minutes": 1737.4,
+      "primary_minutes": 1271.4,
+      "chances_per_90": 1.132602,
+      "xt_per_90": 0.168954,
+      "xa_per_90": 0.059755,
+      "profile": true
+    },
+    {
+      "id": 3343,
+      "name": "Dan Gosling",
+      "team": "AFC Bournemouth",
+      "minutes": 2632.2,
+      "primary_minutes": 1764.6,
+      "chances_per_90": 0.816061,
+      "xt_per_90": 0.089243,
+      "xa_per_90": 0.077637,
+      "profile": true
+    },
+    {
+      "id": 3532,
+      "name": "Jordan Brian Henderson",
+      "team": "Liverpool",
+      "minutes": 1374.6,
+      "primary_minutes": 861.8,
+      "chances_per_90": 0.835481,
+      "xt_per_90": 0.195979,
+      "xa_per_90": 0.101045,
+      "profile": false
+    },
+    {
+      "id": 3605,
+      "name": "Sung-Yeung Ki",
+      "team": "Swansea City",
+      "minutes": 1981.2,
+      "primary_minutes": 1643.7,
+      "chances_per_90": 1.040358,
+      "xt_per_90": 0.119192,
+      "xa_per_90": 0.050539,
+      "profile": true
+    },
+    {
+      "id": 7153,
+      "name": "Jordan Veretout",
+      "team": "Aston Villa",
+      "minutes": 1938.5,
+      "primary_minutes": 1293.0,
+      "chances_per_90": 1.809777,
+      "xt_per_90": 0.237893,
+      "xa_per_90": 0.156652,
+      "profile": true
+    },
+    {
+      "id": 18751,
+      "name": "Jack Rodwell",
+      "team": "Sunderland",
+      "minutes": 1277.8,
+      "primary_minutes": 862.6,
+      "chances_per_90": 0.626003,
+      "xt_per_90": 0.043849,
+      "xa_per_90": 0.024382,
+      "profile": false
+    }
+  ],
+  "composition": {
+    "players": 6,
+    "chances": 91,
+    "dead_ball_share": 0.186813,
+    "cross_share": 0.087912,
+    "low_quality_share": 0.549451,
+    "open_play_share": 0.747253,
+    "median_xa": 0.041613
+  }
+}

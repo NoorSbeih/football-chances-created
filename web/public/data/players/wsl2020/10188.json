@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 10188,
+  "name": "Caroline Weir",
+  "team": "Manchester City WFC",
+  "minutes": 1539.4,
+  "primary_minutes": 1511.3,
+  "group": "CM",
+  "group_label": "Central midfielders",
+  "peers": 5,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.635564,
+      "percentile": 80
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 3.870766,
+      "percentile": 80
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 3.096613,
+      "percentile": 100
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.905608,
+      "percentile": 100
+    }
+  ]
+}

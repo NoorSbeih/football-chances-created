@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3507,
+  "name": "Wilfried Zaha",
+  "team": "Crystal Palace",
+  "minutes": 2647.8,
+  "primary_minutes": 2509.0,
+  "group": "W",
+  "group_label": "Wingers",
+  "peers": 54,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.219642,
+      "percentile": 22
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 3.228361,
+      "percentile": 46
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 3.766421,
+      "percentile": 67
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.219603,
+      "percentile": 35
+    }
+  ]
+}

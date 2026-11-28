@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 2966,
+  "name": "Stéphane Sessègnon",
+  "team": "West Bromwich Albion",
+  "minutes": 1859.8,
+  "primary_minutes": 1762.6,
+  "group": "W",
+  "group_label": "Wingers",
+  "peers": 54,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.41053,
+      "percentile": 83
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 2.961568,
+      "percentile": 35
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 3.063691,
+      "percentile": 54
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.429723,
+      "percentile": 50
+    }
+  ]
+}

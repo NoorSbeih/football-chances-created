@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3538,
+  "name": "Wayne Mark Rooney",
+  "team": "Manchester United",
+  "minutes": 2548.2,
+  "primary_minutes": 1565.5,
+  "group": "ST",
+  "group_label": "Strikers",
+  "peers": 33,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.245698,
+      "percentile": 61
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 1.72474,
+      "percentile": 79
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 1.954705,
+      "percentile": 82
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.552266,
+      "percentile": 100
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 46541,
+  "name": "Asmita Ale",
+  "team": "Aston Villa",
+  "minutes": 1579.5,
+  "primary_minutes": 1393.7,
+  "group": "FB",
+  "group_label": "Fullbacks",
+  "peers": 24,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.156872,
+      "percentile": 21
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 4.068451,
+      "percentile": 29
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.645786,
+      "percentile": 25
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.516629,
+      "percentile": 42
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3475,
+  "name": "Per Mertesacker",
+  "team": "Arsenal",
+  "minutes": 2178.4,
+  "primary_minutes": 2178.4,
+  "group": "CB",
+  "group_label": "Centre-backs",
+  "peers": 59,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.468646,
+      "percentile": 98
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 1.859188,
+      "percentile": 49
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.041315,
+      "percentile": 17
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.041315,
+      "percentile": 12
+    }
+  ]
+}

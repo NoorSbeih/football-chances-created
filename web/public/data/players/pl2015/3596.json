@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3596,
+  "name": "Gareth McAuley",
+  "team": "West Bromwich Albion",
+  "minutes": 3275.5,
+  "primary_minutes": 3275.5,
+  "group": "CB",
+  "group_label": "Centre-backs",
+  "peers": 59,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.170398,
+      "percentile": 17
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 2.033254,
+      "percentile": 56
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.054953,
+      "percentile": 25
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.164858,
+      "percentile": 61
+    }
+  ]
+}

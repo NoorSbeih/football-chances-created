@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3518,
+  "name": "Leighton Baines",
+  "team": "Everton",
+  "minutes": 1584.8,
+  "primary_minutes": 1584.8,
+  "group": "FB",
+  "group_label": "Fullbacks",
+  "peers": 54,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.407412,
+      "percentile": 67
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 9.08622,
+      "percentile": 100
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 2.782655,
+      "percentile": 98
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.192566,
+      "percentile": 94
+    }
+  ]
+}

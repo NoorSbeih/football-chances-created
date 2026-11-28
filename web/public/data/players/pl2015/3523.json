@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3523,
+  "name": "Craig Dawson",
+  "team": "West Bromwich Albion",
+  "minutes": 3627.2,
+  "primary_minutes": 3364.2,
+  "group": "FB",
+  "group_label": "Fullbacks",
+  "peers": 54,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.223859,
+      "percentile": 19
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 6.68804,
+      "percentile": 85
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 1.177095,
+      "percentile": 39
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.6153,
+      "percentile": 48
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 24239,
+  "name": "Jemma Elizabeth Purfield",
+  "team": "Bristol City WFC",
+  "minutes": 2030.1,
+  "primary_minutes": 1949.1,
+  "group": "FB",
+  "group_label": "Fullbacks",
+  "peers": 24,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.152462,
+      "percentile": 17
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 4.571378,
+      "percentile": 46
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 1.062037,
+      "percentile": 58
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.646458,
+      "percentile": 58
+    }
+  ]
+}

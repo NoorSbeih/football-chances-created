@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3325,
+  "name": "Marko Arnautović",
+  "team": "Stoke City",
+  "minutes": 2977.3,
+  "primary_minutes": 2891.9,
+  "group": "W",
+  "group_label": "Wingers",
+  "peers": 54,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.241573,
+      "percentile": 33
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 3.4233,
+      "percentile": 52
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 2.302947,
+      "percentile": 30
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.462683,
+      "percentile": 54
+    }
+  ]
+}

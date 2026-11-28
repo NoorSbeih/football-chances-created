@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3049,
+  "name": "Matt Ritchie",
+  "team": "AFC Bournemouth",
+  "minutes": 3175.8,
+  "primary_minutes": 3054.2,
+  "group": "W",
+  "group_label": "Wingers",
+  "peers": 54,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.318008,
+      "percentile": 57
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 5.539894,
+      "percentile": 83
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 2.74048,
+      "percentile": 48
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.208168,
+      "percentile": 33
+    }
+  ]
+}

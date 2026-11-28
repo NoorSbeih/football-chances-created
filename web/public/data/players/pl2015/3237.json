@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3237,
+  "name": "Sergio Leonel Agüero del Castillo",
+  "team": "Manchester City",
+  "minutes": 2482.8,
+  "primary_minutes": 2482.8,
+  "group": "ST",
+  "group_label": "Strikers",
+  "peers": 33,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.300758,
+      "percentile": 85
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 1.957436,
+      "percentile": 82
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 3.733628,
+      "percentile": 100
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.942469,
+      "percentile": 55
+    }
+  ]
+}

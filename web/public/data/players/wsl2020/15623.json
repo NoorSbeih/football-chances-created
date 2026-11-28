@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 15623,
+  "name": "Vivianne Miedema",
+  "team": "Arsenal WFC",
+  "minutes": 1983.0,
+  "primary_minutes": 1703.7,
+  "group": "ST",
+  "group_label": "Strikers",
+  "peers": 14,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.437379,
+      "percentile": 86
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 3.063963,
+      "percentile": 100
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 3.750713,
+      "percentile": 100
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.056539,
+      "percentile": 57
+    }
+  ]
+}

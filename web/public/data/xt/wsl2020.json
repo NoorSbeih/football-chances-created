@@ -6,6 +6,19 @@
   "pitch_width": 80.0,
   "converged": true,
   "iterations": 49,
+  "surface": {
+    "defensive": 0.0042,
+    "middle": 0.0099,
+    "final": 0.035,
+    "centre": 0.0342,
+    "wings": 0.0224,
+    "cells_over_ten_percent": 72,
+    "cells_compared": 190,
+    "largest_gap": 0.2153,
+    "rises": true,
+    "centre_higher": true,
+    "within_ten_percent": false
+  },
   "cells": [
     {
       "x": 0,

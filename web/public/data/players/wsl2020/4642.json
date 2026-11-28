@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 4642,
+  "name": "Millie Bright",
+  "team": "Chelsea FCW",
+  "minutes": 1932.0,
+  "primary_minutes": 1931.1,
+  "group": "CB",
+  "group_label": "Centre-backs",
+  "peers": 25,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.765358,
+      "percentile": 80
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 5.452791,
+      "percentile": 88
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.419445,
+      "percentile": 76
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.27963,
+      "percentile": 80
+    }
+  ]
+}

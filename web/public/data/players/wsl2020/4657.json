@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 4657,
+  "name": "Anita Amma Ankyewah Asante",
+  "team": "Aston Villa",
+  "minutes": 1782.8,
+  "primary_minutes": 1230.9,
+  "group": "CB",
+  "group_label": "Centre-backs",
+  "peers": 25,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.1604,
+      "percentile": 36
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 0.950543,
+      "percentile": 8
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.146237,
+      "percentile": 36
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.0,
+      "percentile": 8
+    }
+  ]
+}

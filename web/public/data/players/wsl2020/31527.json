@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 31527,
+  "name": "Ebony Salmon",
+  "team": "Bristol City WFC",
+  "minutes": 1628.8,
+  "primary_minutes": 1227.3,
+  "group": "ST",
+  "group_label": "Strikers",
+  "peers": 14,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.110925,
+      "percentile": 29
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 0.586675,
+      "percentile": 14
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 3.666716,
+      "percentile": 93
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.366672,
+      "percentile": 29
+    }
+  ]
+}

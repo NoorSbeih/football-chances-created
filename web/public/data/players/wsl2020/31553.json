@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 31553,
+  "name": "Cecilie Redisch Kvamme",
+  "team": "West Ham United LFC",
+  "minutes": 1591.6,
+  "primary_minutes": 1588.7,
+  "group": "FB",
+  "group_label": "Fullbacks",
+  "peers": 24,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.227306,
+      "percentile": 38
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 4.135348,
+      "percentile": 33
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 1.019675,
+      "percentile": 50
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.679783,
+      "percentile": 67
+    }
+  ]
+}

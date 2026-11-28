@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 31568,
+  "name": "Rebecca Holloway",
+  "team": "Birmingham City WFC",
+  "minutes": 1953.5,
+  "primary_minutes": 1953.5,
+  "group": "FB",
+  "group_label": "Fullbacks",
+  "peers": 24,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.124815,
+      "percentile": 12
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 3.547523,
+      "percentile": 17
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.645004,
+      "percentile": 21
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.27643,
+      "percentile": 12
+    }
+  ]
+}

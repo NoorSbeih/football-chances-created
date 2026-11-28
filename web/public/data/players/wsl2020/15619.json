@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 15619,
+  "name": "Bethany Mead",
+  "team": "Arsenal WFC",
+  "minutes": 1745.8,
+  "primary_minutes": 1570.7,
+  "group": "W",
+  "group_label": "Wingers",
+  "peers": 18,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.622764,
+      "percentile": 94
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 5.214208,
+      "percentile": 94
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 3.609836,
+      "percentile": 67
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.71897,
+      "percentile": 67
+    }
+  ]
+}

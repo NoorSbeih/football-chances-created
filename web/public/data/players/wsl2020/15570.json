@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 15570,
+  "name": "Chloe Kelly",
+  "team": "Manchester City WFC",
+  "minutes": 1800.0,
+  "primary_minutes": 1798.8,
+  "group": "W",
+  "group_label": "Wingers",
+  "peers": 18,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.565866,
+      "percentile": 89
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 4.903158,
+      "percentile": 83
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 5.803739,
+      "percentile": 100
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 2.70174,
+      "percentile": 89
+    }
+  ]
+}

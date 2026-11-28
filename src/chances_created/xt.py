@@ -54,6 +54,7 @@ class SurfaceReport:
     centre_higher: bool
     within_ten_percent: bool
     text: str
+    summary: dict
 
 
 def cell_index(
@@ -301,8 +302,9 @@ def fit_competition(competition_key: str, root: Path = ROOT) -> SurfaceReport:
             }
         ),
     )
-    _write_grid(root, competition_key, full)
-    return _surface(full, fitted["first"], fitted["second"], study.xt_min_actions)
+    report = _surface(full, fitted["first"], fitted["second"], study.xt_min_actions)
+    _write_grid(root, competition_key, full, report.summary)
+    return report
 
 
 def _move_rows(frame: pd.DataFrame) -> np.ndarray:
@@ -384,7 +386,7 @@ def _replace(
     connection.unregister("xt_incoming")
 
 
-def _write_grid(root: Path, competition_key: str, grid: XTGrid) -> None:
+def _write_grid(root: Path, competition_key: str, grid: XTGrid, summary: dict) -> None:
     path = root / "web" / "public" / "data" / "xt" / f"{competition_key}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     cells = [
@@ -407,6 +409,7 @@ def _write_grid(root: Path, competition_key: str, grid: XTGrid) -> None:
                 "pitch_width": grid.pitch_width,
                 "converged": grid.converged,
                 "iterations": grid.iterations,
+                "surface": summary,
                 "cells": cells,
             },
             indent=2,
@@ -476,12 +479,26 @@ def _surface(full: XTGrid, first: XTGrid, second: XTGrid, min_actions: int) -> S
             ),
         ]
     )
+    largest_gap = None if not np.isfinite(largest) else round(float(largest), 4)
     return SurfaceReport(
         converged=full.converged and first.converged and second.converged,
         rises=bool(rises),
         centre_higher=bool(centre_higher),
         within_ten_percent=within,
         text=text,
+        summary={
+            "defensive": round(float(defensive), 4),
+            "middle": round(float(middle), 4),
+            "final": round(float(final), 4),
+            "centre": round(float(centre), 4),
+            "wings": round(float(wing), 4),
+            "cells_over_ten_percent": int(over.sum()),
+            "cells_compared": int(compared.sum()),
+            "largest_gap": largest_gap,
+            "rises": bool(rises),
+            "centre_higher": bool(centre_higher),
+            "within_ten_percent": within,
+        },
     )
 
 

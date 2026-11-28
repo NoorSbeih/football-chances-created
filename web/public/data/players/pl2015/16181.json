@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 16181,
+  "name": "Jordy Clasie",
+  "team": "Southampton",
+  "minutes": 1611.3,
+  "primary_minutes": 1260.1,
+  "group": "DM",
+  "group_label": "Defensive midfielders",
+  "peers": 27,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.274301,
+      "percentile": 22
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 3.642682,
+      "percentile": 59
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.857102,
+      "percentile": 74
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.428551,
+      "percentile": 52
+    }
+  ]
+}

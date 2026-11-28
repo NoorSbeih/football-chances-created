@@ -1,0 +1,281 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "group": "FB",
+  "label": "Fullbacks",
+  "players": [
+    {
+      "id": 4649,
+      "name": "Esme Beth Morgan",
+      "team": "Manchester City WFC",
+      "minutes": 1000.5,
+      "primary_minutes": 698.6,
+      "chances_per_90": 0.257648,
+      "xt_per_90": 0.122645,
+      "xa_per_90": 0.018489,
+      "profile": false
+    },
+    {
+      "id": 4848,
+      "name": "Ashleigh Neville",
+      "team": "Tottenham Hotspur Women",
+      "minutes": 1084.0,
+      "primary_minutes": 1084.0,
+      "chances_per_90": 0.664236,
+      "xt_per_90": 0.209008,
+      "xa_per_90": 0.055195,
+      "profile": false
+    },
+    {
+      "id": 10178,
+      "name": "Lucy Bronze",
+      "team": "Manchester City WFC",
+      "minutes": 1640.0,
+      "primary_minutes": 1620.0,
+      "chances_per_90": 1.388875,
+      "xt_per_90": 0.29898,
+      "xa_per_90": 0.154139,
+      "profile": true
+    },
+    {
+      "id": 10196,
+      "name": "Kirsty Smith",
+      "team": "Manchester United",
+      "minutes": 1129.5,
+      "primary_minutes": 1119.9,
+      "chances_per_90": 0.642917,
+      "xt_per_90": 0.151966,
+      "xa_per_90": 0.047621,
+      "profile": false
+    },
+    {
+      "id": 10222,
+      "name": "Jonna Ann-Charlotte Andersson",
+      "team": "Chelsea FCW",
+      "minutes": 1651.5,
+      "primary_minutes": 1651.5,
+      "chances_per_90": 1.362386,
+      "xt_per_90": 0.232218,
+      "xa_per_90": 0.138754,
+      "profile": true
+    },
+    {
+      "id": 10382,
+      "name": "Ingrid Moe Wold",
+      "team": "Everton LFC",
+      "minutes": 1826.9,
+      "primary_minutes": 1736.8,
+      "chances_per_90": 0.829095,
+      "xt_per_90": 0.189928,
+      "xa_per_90": 0.077998,
+      "profile": true
+    },
+    {
+      "id": 10395,
+      "name": "Maren Nævdal Mjelde",
+      "team": "Chelsea FCW",
+      "minutes": 1291.3,
+      "primary_minutes": 1136.1,
+      "chances_per_90": 1.188306,
+      "xt_per_90": 0.258305,
+      "xa_per_90": 0.10654,
+      "profile": false
+    },
+    {
+      "id": 15571,
+      "name": "Danielle Turner",
+      "team": "Everton LFC",
+      "minutes": 1204.9,
+      "primary_minutes": 1118.2,
+      "chances_per_90": 0.321935,
+      "xt_per_90": 0.109881,
+      "xa_per_90": 0.016811,
+      "profile": false
+    },
+    {
+      "id": 15572,
+      "name": "Siri Worm",
+      "team": "Tottenham Hotspur Women",
+      "minutes": 1098.7,
+      "primary_minutes": 1075.0,
+      "chances_per_90": 1.172103,
+      "xt_per_90": 0.294415,
+      "xa_per_90": 0.132509,
+      "profile": false
+    },
+    {
+      "id": 15620,
+      "name": "Katie McCabe",
+      "team": "Arsenal WFC",
+      "minutes": 1847.5,
+      "primary_minutes": 1733.9,
+      "chances_per_90": 2.387731,
+      "xt_per_90": 0.528132,
+      "xa_per_90": 0.272111,
+      "profile": true
+    },
+    {
+      "id": 15704,
+      "name": "Lily Woodham",
+      "team": "Reading WFC",
+      "minutes": 967.1,
+      "primary_minutes": 945.5,
+      "chances_per_90": 0.571148,
+      "xt_per_90": 0.139903,
+      "xa_per_90": 0.048525,
+      "profile": false
+    },
+    {
+      "id": 15724,
+      "name": "Mayumi Pacheco",
+      "team": "West Ham United LFC",
+      "minutes": 1180.8,
+      "primary_minutes": 1080.1,
+      "chances_per_90": 0.499966,
+      "xt_per_90": 0.148842,
+      "xa_per_90": 0.01516,
+      "profile": false
+    },
+    {
+      "id": 16392,
+      "name": "Felicity Gibbons",
+      "team": "Brighton & Hove Albion WFC",
+      "minutes": 1179.3,
+      "primary_minutes": 1142.9,
+      "chances_per_90": 0.472498,
+      "xt_per_90": 0.106141,
+      "xa_per_90": 0.059962,
+      "profile": false
+    },
+    {
+      "id": 18998,
+      "name": "Emma Mukandi",
+      "team": "Reading WFC",
+      "minutes": 1301.5,
+      "primary_minutes": 1126.4,
+      "chances_per_90": 1.278394,
+      "xt_per_90": 0.309629,
+      "xa_per_90": 0.137852,
+      "profile": false
+    },
+    {
+      "id": 19592,
+      "name": "Harriet Scott",
+      "team": "Birmingham City WFC",
+      "minutes": 1881.5,
+      "primary_minutes": 1217.3,
+      "chances_per_90": 0.147865,
+      "xt_per_90": 0.094897,
+      "xa_per_90": 0.017509,
+      "profile": true
+    },
+    {
+      "id": 22337,
+      "name": "Maya Le Tissier",
+      "team": "Brighton & Hove Albion WFC",
+      "minutes": 2135.1,
+      "primary_minutes": 1466.1,
+      "chances_per_90": 0.552504,
+      "xt_per_90": 0.166152,
+      "xa_per_90": 0.031281,
+      "profile": true
+    },
+    {
+      "id": 24239,
+      "name": "Jemma Elizabeth Purfield",
+      "team": "Bristol City WFC",
+      "minutes": 2030.1,
+      "primary_minutes": 1949.1,
+      "chances_per_90": 0.646458,
+      "xt_per_90": 0.162589,
+      "xa_per_90": 0.047646,
+      "profile": true
+    },
+    {
+      "id": 24922,
+      "name": "Florence Allen",
+      "team": "Bristol City WFC",
+      "minutes": 1146.7,
+      "primary_minutes": 812.0,
+      "chances_per_90": 0.443367,
+      "xt_per_90": 0.103178,
+      "xa_per_90": 0.020175,
+      "profile": false
+    },
+    {
+      "id": 31553,
+      "name": "Cecilie Redisch Kvamme",
+      "team": "West Ham United LFC",
+      "minutes": 1591.6,
+      "primary_minutes": 1588.7,
+      "chances_per_90": 0.679783,
+      "xt_per_90": 0.129389,
+      "xa_per_90": 0.110749,
+      "profile": true
+    },
+    {
+      "id": 31568,
+      "name": "Rebecca Holloway",
+      "team": "Birmingham City WFC",
+      "minutes": 1953.5,
+      "primary_minutes": 1953.5,
+      "chances_per_90": 0.27643,
+      "xt_per_90": 0.108799,
+      "xa_per_90": 0.032613,
+      "profile": true
+    },
+    {
+      "id": 46536,
+      "name": "Caroline Siems",
+      "team": "Aston Villa",
+      "minutes": 1007.5,
+      "primary_minutes": 928.1,
+      "chances_per_90": 0.387875,
+      "xt_per_90": 0.119155,
+      "xa_per_90": 0.03023,
+      "profile": false
+    },
+    {
+      "id": 46538,
+      "name": "Ella Franklin-Fraiture",
+      "team": "Aston Villa",
+      "minutes": 902.2,
+      "primary_minutes": 901.7,
+      "chances_per_90": 0.399226,
+      "xt_per_90": 0.144038,
+      "xa_per_90": 0.021828,
+      "profile": false
+    },
+    {
+      "id": 46541,
+      "name": "Asmita Ale",
+      "team": "Aston Villa",
+      "minutes": 1579.5,
+      "primary_minutes": 1393.7,
+      "chances_per_90": 0.516629,
+      "xt_per_90": 0.095618,
+      "xa_per_90": 0.058111,
+      "profile": true
+    },
+    {
+      "id": 46639,
+      "name": "Ona Batlle Pascual",
+      "team": "Manchester United W",
+      "minutes": 1736.1,
+      "primary_minutes": 1736.1,
+      "chances_per_90": 0.933131,
+      "xt_per_90": 0.203473,
+      "xa_per_90": 0.043907,
+      "profile": true
+    }
+  ],
+  "composition": {
+    "players": 24,
+    "chances": 278,
+    "dead_ball_share": 0.323741,
+    "cross_share": 0.31295,
+    "low_quality_share": 0.395683,
+    "open_play_share": 0.406475,
+    "median_xa": 0.063604
+  }
+}

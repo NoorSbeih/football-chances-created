@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 19362,
+  "name": "Rudy Gestede",
+  "team": "Aston Villa",
+  "minutes": 1827.6,
+  "primary_minutes": 1522.4,
+  "group": "ST",
+  "group_label": "Strikers",
+  "peers": 33,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.165186,
+      "percentile": 24
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 0.472944,
+      "percentile": 3
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.29559,
+      "percentile": 3
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.650298,
+      "percentile": 15
+    }
+  ]
+}

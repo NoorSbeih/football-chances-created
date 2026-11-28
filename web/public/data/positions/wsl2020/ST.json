@@ -1,0 +1,171 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "group": "ST",
+  "label": "Strikers",
+  "players": [
+    {
+      "id": 4961,
+      "name": "Samantha May Kerr",
+      "team": "Chelsea FCW",
+      "minutes": 1601.0,
+      "primary_minutes": 1166.1,
+      "chances_per_90": 1.929567,
+      "xt_per_90": 0.157949,
+      "xa_per_90": 0.314748,
+      "profile": true
+    },
+    {
+      "id": 6817,
+      "name": "Christen Annemarie Press",
+      "team": "Manchester United",
+      "minutes": 1009.9,
+      "primary_minutes": 898.5,
+      "chances_per_90": 0.601002,
+      "xt_per_90": 0.09674,
+      "xa_per_90": 0.10307,
+      "profile": false
+    },
+    {
+      "id": 10102,
+      "name": "Stine Larsen",
+      "team": "Aston Villa",
+      "minutes": 1567.3,
+      "primary_minutes": 1288.0,
+      "chances_per_90": 0.139757,
+      "xt_per_90": 0.055767,
+      "xa_per_90": 0.004889,
+      "profile": true
+    },
+    {
+      "id": 10180,
+      "name": "Ellen White",
+      "team": "Manchester City WFC",
+      "minutes": 1614.0,
+      "primary_minutes": 1613.0,
+      "chances_per_90": 0.725365,
+      "xt_per_90": -0.042247,
+      "xa_per_90": 0.102096,
+      "profile": true
+    },
+    {
+      "id": 15550,
+      "name": "Bethany England",
+      "team": "Chelsea FCW",
+      "minutes": 1069.1,
+      "primary_minutes": 910.0,
+      "chances_per_90": 1.977938,
+      "xt_per_90": 0.121218,
+      "xa_per_90": 0.359522,
+      "profile": false
+    },
+    {
+      "id": 15580,
+      "name": "Claudia Walker",
+      "team": "Birmingham City WFC",
+      "minutes": 1956.8,
+      "primary_minutes": 1642.6,
+      "chances_per_90": 0.328739,
+      "xt_per_90": 0.018906,
+      "xa_per_90": 0.02249,
+      "profile": true
+    },
+    {
+      "id": 15623,
+      "name": "Vivianne Miedema",
+      "team": "Arsenal WFC",
+      "minutes": 1983.0,
+      "primary_minutes": 1703.7,
+      "chances_per_90": 1.056539,
+      "xt_per_90": 0.206855,
+      "xa_per_90": 0.178635,
+      "profile": true
+    },
+    {
+      "id": 19499,
+      "name": "Shania Hayles",
+      "team": "Aston Villa",
+      "minutes": 1011.1,
+      "primary_minutes": 831.5,
+      "chances_per_90": 1.190548,
+      "xt_per_90": 0.136159,
+      "xa_per_90": 0.198523,
+      "profile": false
+    },
+    {
+      "id": 23412,
+      "name": "Abigail Harrison",
+      "team": "Bristol City WFC",
+      "minutes": 938.5,
+      "primary_minutes": 662.1,
+      "chances_per_90": 1.08737,
+      "xt_per_90": 0.010749,
+      "xa_per_90": 0.094873,
+      "profile": false
+    },
+    {
+      "id": 24281,
+      "name": "Danielle Carter",
+      "team": "Reading WFC",
+      "minutes": 1410.7,
+      "primary_minutes": 936.8,
+      "chances_per_90": 1.152881,
+      "xt_per_90": 0.107791,
+      "xa_per_90": 0.124289,
+      "profile": false
+    },
+    {
+      "id": 25453,
+      "name": "Geum-Min Lee",
+      "team": "Brighton & Hove Albion WFC",
+      "minutes": 1101.4,
+      "primary_minutes": 870.9,
+      "chances_per_90": 1.033389,
+      "xt_per_90": 0.043334,
+      "xa_per_90": 0.070482,
+      "profile": false
+    },
+    {
+      "id": 31527,
+      "name": "Ebony Salmon",
+      "team": "Bristol City WFC",
+      "minutes": 1628.8,
+      "primary_minutes": 1227.3,
+      "chances_per_90": 0.366672,
+      "xt_per_90": 0.205045,
+      "xa_per_90": 0.057709,
+      "profile": true
+    },
+    {
+      "id": 31558,
+      "name": "Martha Thomas",
+      "team": "West Ham United LFC",
+      "minutes": 1318.0,
+      "primary_minutes": 1275.9,
+      "chances_per_90": 1.481325,
+      "xt_per_90": 0.153146,
+      "xa_per_90": 0.123761,
+      "profile": false
+    },
+    {
+      "id": 31702,
+      "name": "Rianna Dean",
+      "team": "Tottenham Hotspur Women",
+      "minutes": 938.5,
+      "primary_minutes": 663.5,
+      "chances_per_90": 0.271275,
+      "xt_per_90": -0.014412,
+      "xa_per_90": 0.004171,
+      "profile": false
+    }
+  ],
+  "composition": {
+    "players": 14,
+    "chances": 161,
+    "dead_ball_share": 0.0,
+    "cross_share": 0.173913,
+    "low_quality_share": 0.329193,
+    "open_play_share": 0.826087,
+    "median_xa": 0.075363
+  }
+}

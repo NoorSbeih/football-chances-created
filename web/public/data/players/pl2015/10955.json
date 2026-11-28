@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 10955,
+  "name": "Harry Kane",
+  "team": "Tottenham Hotspur",
+  "minutes": 3557.2,
+  "primary_minutes": 3557.2,
+  "group": "ST",
+  "group_label": "Strikers",
+  "peers": 33,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.343459,
+      "percentile": 97
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 2.403591,
+      "percentile": 94
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 2.277086,
+      "percentile": 85
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.012038,
+      "percentile": 64
+    }
+  ]
+}

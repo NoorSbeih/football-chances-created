@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 46534,
+  "name": "Elisha N''Dow",
+  "team": "Aston Villa",
+  "minutes": 1683.1,
+  "primary_minutes": 1682.5,
+  "group": "CB",
+  "group_label": "Centre-backs",
+  "peers": 25,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.08854,
+      "percentile": 12
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 2.193195,
+      "percentile": 48
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.427941,
+      "percentile": 84
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.21397,
+      "percentile": 64
+    }
+  ]
+}

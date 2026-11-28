@@ -1,0 +1,28 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "group": "AM",
+  "label": "Attacking midfielders",
+  "players": [
+    {
+      "id": 10108,
+      "name": "Pernille Mosegaard Harder",
+      "team": "Chelsea FCW",
+      "minutes": 1359.8,
+      "primary_minutes": 844.7,
+      "chances_per_90": 1.278549,
+      "xt_per_90": 0.225852,
+      "xa_per_90": 0.175922,
+      "profile": false
+    }
+  ],
+  "composition": {
+    "players": 1,
+    "chances": 12,
+    "dead_ball_share": 0.0,
+    "cross_share": 0.416667,
+    "low_quality_share": 0.333333,
+    "open_play_share": 0.583333,
+    "median_xa": 0.096888
+  }
+}

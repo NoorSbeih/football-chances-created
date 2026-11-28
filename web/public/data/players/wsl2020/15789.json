@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 15789,
+  "name": "Rikke Læntver Sevecke",
+  "team": "Everton LFC",
+  "minutes": 1782.9,
+  "primary_minutes": 1780.9,
+  "group": "CB",
+  "group_label": "Centre-backs",
+  "peers": 25,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.338789,
+      "percentile": 64
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 2.425745,
+      "percentile": 60
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.202145,
+      "percentile": 56
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.252682,
+      "percentile": 72
+    }
+  ]
+}

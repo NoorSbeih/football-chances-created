@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 3967,
+  "name": "Claudio Ariel Yacob",
+  "team": "West Bromwich Albion",
+  "minutes": 3020.2,
+  "primary_minutes": 2335.7,
+  "group": "DM",
+  "group_label": "Defensive midfielders",
+  "peers": 27,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.159999,
+      "percentile": 7
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 2.157853,
+      "percentile": 19
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.231199,
+      "percentile": 15
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.269732,
+      "percentile": 15
+    }
+  ]
+}

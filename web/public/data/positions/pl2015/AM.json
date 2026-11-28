@@ -1,0 +1,83 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "group": "AM",
+  "label": "Attacking midfielders",
+  "players": [
+    {
+      "id": 3496,
+      "name": "Mesut Özil",
+      "team": "Arsenal",
+      "minutes": 3200.9,
+      "primary_minutes": 3131.6,
+      "chances_per_90": 4.052281,
+      "xt_per_90": 0.513499,
+      "xa_per_90": 0.393504,
+      "profile": true
+    },
+    {
+      "id": 3944,
+      "name": "Gylfi Þór Sigurðsson",
+      "team": "Swansea City",
+      "minutes": 3112.0,
+      "primary_minutes": 2299.2,
+      "chances_per_90": 1.761445,
+      "xt_per_90": 0.185151,
+      "xa_per_90": 0.170116,
+      "profile": true
+    },
+    {
+      "id": 4275,
+      "name": "Ross Barkley",
+      "team": "Everton",
+      "minutes": 3268.2,
+      "primary_minutes": 2472.7,
+      "chances_per_90": 1.783497,
+      "xt_per_90": 0.25025,
+      "xa_per_90": 0.147512,
+      "profile": true
+    },
+    {
+      "id": 4913,
+      "name": "Bojan Krkíc Pérez",
+      "team": "Stoke City",
+      "minutes": 1802.0,
+      "primary_minutes": 1156.8,
+      "chances_per_90": 1.011453,
+      "xt_per_90": 0.114917,
+      "xa_per_90": 0.062697,
+      "profile": true
+    },
+    {
+      "id": 10966,
+      "name": "Wes Hoolahan",
+      "team": "Norwich City",
+      "minutes": 2094.2,
+      "primary_minutes": 1360.9,
+      "chances_per_90": 1.454966,
+      "xt_per_90": 0.166087,
+      "xa_per_90": 0.14942,
+      "profile": true
+    },
+    {
+      "id": 40122,
+      "name": "Oscar dos Santos Emboaba Júnior",
+      "team": "Chelsea",
+      "minutes": 1898.2,
+      "primary_minutes": 1220.3,
+      "chances_per_90": 1.401284,
+      "xt_per_90": 0.189489,
+      "xa_per_90": 0.13029,
+      "profile": true
+    }
+  ],
+  "composition": {
+    "players": 6,
+    "chances": 289,
+    "dead_ball_share": 0.301038,
+    "cross_share": 0.141869,
+    "low_quality_share": 0.349481,
+    "open_play_share": 0.591696,
+    "median_xa": 0.066129
+  }
+}

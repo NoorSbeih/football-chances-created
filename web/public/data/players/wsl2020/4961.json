@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 4961,
+  "name": "Samantha May Kerr",
+  "team": "Chelsea FCW",
+  "minutes": 1601.0,
+  "primary_minutes": 1166.1,
+  "group": "ST",
+  "group_label": "Strikers",
+  "peers": 14,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.397999,
+      "percentile": 71
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 2.932941,
+      "percentile": 93
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 3.241672,
+      "percentile": 86
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.929567,
+      "percentile": 93
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 import duckdb
-from tests.harness import build, event, lineup, period_markers, spell
 
 from chances_created.config import database_path
+from tests.harness import build, event, lineup, period_markers, spell
 
 
 def test_key_passes_carry_xa_dead_ball_and_low_quality(tmp_path) -> None:

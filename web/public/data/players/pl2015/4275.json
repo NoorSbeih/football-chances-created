@@ -1,0 +1,42 @@
+{
+  "sample": "pl2015",
+  "sample_name": "Premier League 2015/16",
+  "id": 4275,
+  "name": "Ross Barkley",
+  "team": "Everton",
+  "minutes": 3268.2,
+  "primary_minutes": 2472.7,
+  "group": "AM",
+  "group_label": "Attacking midfielders",
+  "peers": 6,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.438117,
+      "percentile": 83
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 4.913715,
+      "percentile": 67
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 3.166616,
+      "percentile": 67
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 1.783497,
+      "percentile": 83
+    }
+  ]
+}

@@ -7,6 +7,7 @@ from prefect import flow, task
 
 from chances_created.analysis import analyse
 from chances_created.config import ROOT, ConfigError, get_competition
+from chances_created.export import export_competition
 from chances_created.extract import extract_competition
 from chances_created.inspect import connect, key_pass_link
 from chances_created.load import load_raw
@@ -94,6 +95,12 @@ def analyse_task(competition_key: str) -> dict:
     return {"text": report.text}
 
 
+@task(name="export")
+def export_task(competition_key: str) -> dict:
+    result = export_competition(competition_key, ROOT)
+    return {"text": result.text}
+
+
 @flow(name="chances-created-build")
 def build_flow(competition: str = "pl2015") -> None:
     try:
@@ -142,3 +149,5 @@ def build_flow(competition: str = "pl2015") -> None:
         raise SystemExit("expected threat is not higher in the centre than on the wings")
     analysed = analyse_task(spec.key)
     print(analysed["text"])
+    exported = export_task(spec.key)
+    print(exported["text"])

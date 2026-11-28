@@ -1,0 +1,72 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "group": "CM",
+  "label": "Central midfielders",
+  "players": [
+    {
+      "id": 5087,
+      "name": "Samantha June Mewis",
+      "team": "Manchester City WFC",
+      "minutes": 1222.4,
+      "primary_minutes": 1124.5,
+      "chances_per_90": 1.280529,
+      "xt_per_90": 0.162771,
+      "xa_per_90": 0.163096,
+      "profile": false
+    },
+    {
+      "id": 10188,
+      "name": "Caroline Weir",
+      "team": "Manchester City WFC",
+      "minutes": 1539.4,
+      "primary_minutes": 1511.3,
+      "chances_per_90": 1.905608,
+      "xt_per_90": 0.204877,
+      "xa_per_90": 0.200296,
+      "profile": true
+    },
+    {
+      "id": 10650,
+      "name": "Jill Roord",
+      "team": "Arsenal WFC",
+      "minutes": 1402.0,
+      "primary_minutes": 1207.3,
+      "chances_per_90": 1.416349,
+      "xt_per_90": 0.028666,
+      "xa_per_90": 0.179846,
+      "profile": false
+    },
+    {
+      "id": 10658,
+      "name": "Danielle van de Donk",
+      "team": "Arsenal WFC",
+      "minutes": 1331.5,
+      "primary_minutes": 1166.1,
+      "chances_per_90": 1.466417,
+      "xt_per_90": 0.115869,
+      "xa_per_90": 0.129901,
+      "profile": false
+    },
+    {
+      "id": 47520,
+      "name": "Mollie Green",
+      "team": "Birmingham City WFC",
+      "minutes": 1022.4,
+      "primary_minutes": 947.7,
+      "chances_per_90": 0.474812,
+      "xt_per_90": 0.022475,
+      "xa_per_90": 0.058244,
+      "profile": false
+    }
+  ],
+  "composition": {
+    "players": 5,
+    "chances": 91,
+    "dead_ball_share": 0.10989,
+    "cross_share": 0.098901,
+    "low_quality_share": 0.307692,
+    "open_play_share": 0.813187,
+    "median_xa": 0.078573
+  }
+}

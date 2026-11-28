@@ -1,0 +1,2648 @@
+{
+  "thresholds": {
+    "minutes_floor": 900,
+    "primary_share": 0.6,
+    "named_player_floor": 1500,
+    "min_players": 20,
+    "low_quality_xg": 0.05,
+    "dead_ball_types": [
+      "Corner",
+      "Free Kick",
+      "Throw-in"
+    ],
+    "progressive_remaining_share": 0.25,
+    "sca_actions": 2,
+    "sca_count_carries": false,
+    "xt_grid_x": 16,
+    "xt_grid_y": 12,
+    "xt_pitch_length": 120,
+    "xt_pitch_width": 80,
+    "xt_convergence": 1e-06,
+    "xt_failed_action_value": 0.0,
+    "xt_min_actions": 100,
+    "bootstrap_draws": 2000,
+    "receiver_min_receptions": 20
+  },
+  "samples": {
+    "pl2015": {
+      "key": "pl2015",
+      "name": "Premier League 2015/16",
+      "role": "main",
+      "players_in_study": 305,
+      "mixed": 66,
+      "groups": [
+        {
+          "key": "CB",
+          "label": "Centre-backs",
+          "players": 59,
+          "chart_players": 59,
+          "chances": 235,
+          "dead_ball_share": 0.093617,
+          "cross_share": 0.068085,
+          "low_quality_share": 0.480851,
+          "open_play_share": 0.838298,
+          "median_xa": 0.051715
+        },
+        {
+          "key": "FB",
+          "label": "Fullbacks",
+          "players": 54,
+          "chart_players": 54,
+          "chances": 944,
+          "dead_ball_share": 0.135593,
+          "cross_share": 0.393008,
+          "low_quality_share": 0.42161,
+          "open_play_share": 0.48411,
+          "median_xa": 0.059442
+        },
+        {
+          "key": "DM",
+          "label": "Defensive midfielders",
+          "players": 27,
+          "chart_players": 27,
+          "chances": 280,
+          "dead_ball_share": 0.178571,
+          "cross_share": 0.089286,
+          "low_quality_share": 0.610714,
+          "open_play_share": 0.767857,
+          "median_xa": 0.03626
+        },
+        {
+          "key": "CM",
+          "label": "Central midfielders",
+          "players": 6,
+          "chart_players": 6,
+          "chances": 91,
+          "dead_ball_share": 0.186813,
+          "cross_share": 0.087912,
+          "low_quality_share": 0.549451,
+          "open_play_share": 0.747253,
+          "median_xa": 0.041613
+        },
+        {
+          "key": "AM",
+          "label": "Attacking midfielders",
+          "players": 6,
+          "chart_players": 6,
+          "chances": 289,
+          "dead_ball_share": 0.301038,
+          "cross_share": 0.141869,
+          "low_quality_share": 0.349481,
+          "open_play_share": 0.591696,
+          "median_xa": 0.066129
+        },
+        {
+          "key": "W",
+          "label": "Wingers",
+          "players": 54,
+          "chart_players": 54,
+          "chances": 1611,
+          "dead_ball_share": 0.19491,
+          "cross_share": 0.24581,
+          "low_quality_share": 0.392303,
+          "open_play_share": 0.584109,
+          "median_xa": 0.064516
+        },
+        {
+          "key": "ST",
+          "label": "Strikers",
+          "players": 33,
+          "chart_players": 33,
+          "chances": 669,
+          "dead_ball_share": 0.00299,
+          "cross_share": 0.100149,
+          "low_quality_share": 0.466368,
+          "open_play_share": 0.896861,
+          "median_xa": 0.054715
+        }
+      ],
+      "correlations": [
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "box_entries",
+          "rho": 0.865423,
+          "ci_low": 0.826984,
+          "ci_high": 0.895287,
+          "n": 305
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "progressive_passes",
+          "rho": 0.490436,
+          "ci_low": 0.403571,
+          "ci_high": 0.57244,
+          "n": 305
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "sca",
+          "rho": 0.958622,
+          "ci_low": 0.943777,
+          "ci_high": 0.968749,
+          "n": 305
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xa",
+          "rho": 0.930771,
+          "ci_low": 0.909294,
+          "ci_high": 0.946276,
+          "n": 305
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xg_buildup",
+          "rho": 0.238243,
+          "ci_low": 0.131435,
+          "ci_high": 0.339979,
+          "n": 305
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xg_chain",
+          "rho": 0.713361,
+          "ci_low": 0.650127,
+          "ci_high": 0.767698,
+          "n": 305
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xt_added",
+          "rho": 0.662255,
+          "ci_low": 0.583363,
+          "ci_high": 0.728983,
+          "n": 305
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "box_entries",
+          "rho": 0.441992,
+          "ci_low": 0.222964,
+          "ci_high": 0.62498,
+          "n": 59
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "progressive_passes",
+          "rho": 0.489857,
+          "ci_low": 0.265594,
+          "ci_high": 0.66673,
+          "n": 59
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "sca",
+          "rho": 0.718854,
+          "ci_low": 0.563607,
+          "ci_high": 0.828292,
+          "n": 59
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xa",
+          "rho": 0.754035,
+          "ci_low": 0.594774,
+          "ci_high": 0.856494,
+          "n": 59
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xg_buildup",
+          "rho": 0.140193,
+          "ci_low": -0.125792,
+          "ci_high": 0.389411,
+          "n": 59
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xg_chain",
+          "rho": 0.311079,
+          "ci_low": 0.063631,
+          "ci_high": 0.53869,
+          "n": 59
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xt_added",
+          "rho": 0.481789,
+          "ci_low": 0.25755,
+          "ci_high": 0.654363,
+          "n": 59
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "box_entries",
+          "rho": 0.739661,
+          "ci_low": 0.543621,
+          "ci_high": 0.862173,
+          "n": 54
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "progressive_passes",
+          "rho": 0.722127,
+          "ci_low": 0.56916,
+          "ci_high": 0.825332,
+          "n": 54
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "sca",
+          "rho": 0.884353,
+          "ci_low": 0.780171,
+          "ci_high": 0.935103,
+          "n": 54
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "xa",
+          "rho": 0.843263,
+          "ci_low": 0.746811,
+          "ci_high": 0.901052,
+          "n": 54
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "xg_buildup",
+          "rho": 0.35506,
+          "ci_low": 0.084503,
+          "ci_high": 0.584904,
+          "n": 54
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "xg_chain",
+          "rho": 0.533448,
+          "ci_low": 0.301161,
+          "ci_high": 0.720662,
+          "n": 54
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "xt_added",
+          "rho": 0.84959,
+          "ci_low": 0.734674,
+          "ci_high": 0.911426,
+          "n": 54
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "box_entries",
+          "rho": 0.712233,
+          "ci_low": 0.486276,
+          "ci_high": 0.849933,
+          "n": 33
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "progressive_passes",
+          "rho": 0.636029,
+          "ci_low": 0.367601,
+          "ci_high": 0.816086,
+          "n": 33
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "sca",
+          "rho": 0.915775,
+          "ci_low": 0.809632,
+          "ci_high": 0.954435,
+          "n": 33
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "xa",
+          "rho": 0.798128,
+          "ci_low": 0.570412,
+          "ci_high": 0.925816,
+          "n": 33
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "xg_buildup",
+          "rho": 0.205214,
+          "ci_low": -0.164428,
+          "ci_high": 0.529961,
+          "n": 33
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "xg_chain",
+          "rho": 0.529412,
+          "ci_low": 0.220427,
+          "ci_high": 0.764512,
+          "n": 33
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "xt_added",
+          "rho": 0.748663,
+          "ci_low": 0.502984,
+          "ci_high": 0.887451,
+          "n": 33
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "box_entries",
+          "rho": 0.65935,
+          "ci_low": 0.44729,
+          "ci_high": 0.809608,
+          "n": 60
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "progressive_passes",
+          "rho": 0.760489,
+          "ci_low": 0.590827,
+          "ci_high": 0.872493,
+          "n": 60
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "sca",
+          "rho": 0.908975,
+          "ci_low": 0.828606,
+          "ci_high": 0.945137,
+          "n": 60
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "xa",
+          "rho": 0.858683,
+          "ci_low": 0.739836,
+          "ci_high": 0.92311,
+          "n": 60
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "xg_buildup",
+          "rho": 0.565435,
+          "ci_low": 0.33347,
+          "ci_high": 0.740735,
+          "n": 60
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "xg_chain",
+          "rho": 0.636677,
+          "ci_low": 0.443639,
+          "ci_high": 0.764617,
+          "n": 60
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "xt_added",
+          "rho": 0.737371,
+          "ci_low": 0.554827,
+          "ci_high": 0.857167,
+          "n": 60
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "box_entries",
+          "rho": 0.253342,
+          "ci_low": -0.072075,
+          "ci_high": 0.564876,
+          "n": 33
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "progressive_passes",
+          "rho": 0.380348,
+          "ci_low": 0.036842,
+          "ci_high": 0.666181,
+          "n": 33
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "sca",
+          "rho": 0.630348,
+          "ci_low": 0.334335,
+          "ci_high": 0.837573,
+          "n": 33
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "xa",
+          "rho": 0.78242,
+          "ci_low": 0.554441,
+          "ci_high": 0.896082,
+          "n": 33
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "xg_buildup",
+          "rho": 0.03643,
+          "ci_low": -0.28524,
+          "ci_high": 0.351796,
+          "n": 33
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "xg_chain",
+          "rho": 0.212901,
+          "ci_low": -0.119843,
+          "ci_high": 0.516286,
+          "n": 33
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "xt_added",
+          "rho": 0.100936,
+          "ci_low": -0.215127,
+          "ci_high": 0.429501,
+          "n": 33
+        }
+      ],
+      "reliability": [
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "box_entries",
+          "split_r": 0.901243,
+          "spearman_brown": 0.948056,
+          "ci_low": 0.93053,
+          "ci_high": 0.96062,
+          "n": 305
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "chances_created",
+          "split_r": 0.821387,
+          "spearman_brown": 0.901936,
+          "ci_low": 0.871712,
+          "ci_high": 0.924804,
+          "n": 305
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "progressive_passes",
+          "split_r": 0.880421,
+          "spearman_brown": 0.936408,
+          "ci_low": 0.915355,
+          "ci_high": 0.951487,
+          "n": 305
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "sca",
+          "split_r": 0.862362,
+          "spearman_brown": 0.926095,
+          "ci_low": 0.904474,
+          "ci_high": 0.94177,
+          "n": 305
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xa",
+          "split_r": 0.726722,
+          "spearman_brown": 0.841736,
+          "ci_low": 0.798456,
+          "ci_high": 0.876575,
+          "n": 305
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xg_buildup",
+          "split_r": 0.603889,
+          "spearman_brown": 0.753031,
+          "ci_low": 0.685236,
+          "ci_high": 0.808185,
+          "n": 305
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xg_chain",
+          "split_r": 0.71249,
+          "spearman_brown": 0.83211,
+          "ci_low": 0.783225,
+          "ci_high": 0.869997,
+          "n": 305
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xt_added",
+          "split_r": 0.858556,
+          "spearman_brown": 0.923896,
+          "ci_low": 0.902854,
+          "ci_high": 0.940782,
+          "n": 305
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "box_entries",
+          "split_r": 0.237923,
+          "spearman_brown": 0.384391,
+          "ci_low": -0.08912,
+          "ci_high": 0.66496,
+          "n": 59
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "chances_created",
+          "split_r": 0.181363,
+          "spearman_brown": 0.30704,
+          "ci_low": -0.19982,
+          "ci_high": 0.599067,
+          "n": 59
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "progressive_passes",
+          "split_r": 0.619345,
+          "spearman_brown": 0.764933,
+          "ci_low": 0.577624,
+          "ci_high": 0.876702,
+          "n": 59
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "sca",
+          "split_r": 0.291969,
+          "spearman_brown": 0.451975,
+          "ci_low": 0.069367,
+          "ci_high": 0.677174,
+          "n": 59
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xa",
+          "split_r": 0.157021,
+          "spearman_brown": 0.271423,
+          "ci_low": -0.244791,
+          "ci_high": 0.564256,
+          "n": 59
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xg_buildup",
+          "split_r": 0.573407,
+          "spearman_brown": 0.728873,
+          "ci_low": 0.5523,
+          "ci_high": 0.826305,
+          "n": 59
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xg_chain",
+          "split_r": 0.58609,
+          "spearman_brown": 0.739038,
+          "ci_low": 0.567809,
+          "ci_high": 0.843769,
+          "n": 59
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xt_added",
+          "split_r": 0.538282,
+          "spearman_brown": 0.699848,
+          "ci_low": 0.480678,
+          "ci_high": 0.83177,
+          "n": 59
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "box_entries",
+          "split_r": 0.559443,
+          "spearman_brown": 0.717491,
+          "ci_low": 0.458306,
+          "ci_high": 0.858327,
+          "n": 54
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "chances_created",
+          "split_r": 0.467476,
+          "spearman_brown": 0.637116,
+          "ci_low": 0.324861,
+          "ci_high": 0.820181,
+          "n": 54
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "progressive_passes",
+          "split_r": 0.705584,
+          "spearman_brown": 0.827381,
+          "ci_low": 0.689955,
+          "ci_high": 0.907621,
+          "n": 54
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "sca",
+          "split_r": 0.694073,
+          "spearman_brown": 0.819413,
+          "ci_low": 0.639989,
+          "ci_high": 0.91465,
+          "n": 54
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "xa",
+          "split_r": 0.178353,
+          "spearman_brown": 0.302716,
+          "ci_low": -0.189392,
+          "ci_high": 0.59841,
+          "n": 54
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "xg_buildup",
+          "split_r": 0.574919,
+          "spearman_brown": 0.730093,
+          "ci_low": 0.49249,
+          "ci_high": 0.8687,
+          "n": 54
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "xg_chain",
+          "split_r": 0.566152,
+          "spearman_brown": 0.722985,
+          "ci_low": 0.482035,
+          "ci_high": 0.863818,
+          "n": 54
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "metric": "xt_added",
+          "split_r": 0.609148,
+          "spearman_brown": 0.757106,
+          "ci_low": 0.544983,
+          "ci_high": 0.876268,
+          "n": 54
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "box_entries",
+          "split_r": 0.732955,
+          "spearman_brown": 0.845902,
+          "ci_low": 0.654362,
+          "ci_high": 0.929915,
+          "n": 33
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "chances_created",
+          "split_r": 0.360963,
+          "spearman_brown": 0.530452,
+          "ci_low": 0.045617,
+          "ci_high": 0.76043,
+          "n": 33
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "progressive_passes",
+          "split_r": 0.721257,
+          "spearman_brown": 0.838058,
+          "ci_low": 0.663482,
+          "ci_high": 0.924357,
+          "n": 33
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "sca",
+          "split_r": 0.473596,
+          "spearman_brown": 0.642776,
+          "ci_low": 0.252835,
+          "ci_high": 0.82622,
+          "n": 33
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "xa",
+          "split_r": 0.388703,
+          "spearman_brown": 0.559807,
+          "ci_low": 0.031499,
+          "ci_high": 0.816541,
+          "n": 33
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "xg_buildup",
+          "split_r": 0.600602,
+          "spearman_brown": 0.75047,
+          "ci_low": 0.500622,
+          "ci_high": 0.878271,
+          "n": 33
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "xg_chain",
+          "split_r": 0.587233,
+          "spearman_brown": 0.739945,
+          "ci_low": 0.448738,
+          "ci_high": 0.885968,
+          "n": 33
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "metric": "xt_added",
+          "split_r": 0.682487,
+          "spearman_brown": 0.811283,
+          "ci_low": 0.548015,
+          "ci_high": 0.936273,
+          "n": 33
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "box_entries",
+          "split_r": 0.723534,
+          "spearman_brown": 0.839594,
+          "ci_low": 0.706744,
+          "ci_high": 0.910111,
+          "n": 60
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "chances_created",
+          "split_r": 0.699361,
+          "spearman_brown": 0.823087,
+          "ci_low": 0.685821,
+          "ci_high": 0.900969,
+          "n": 60
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "progressive_passes",
+          "split_r": 0.820117,
+          "spearman_brown": 0.901169,
+          "ci_low": 0.816288,
+          "ci_high": 0.941161,
+          "n": 60
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "sca",
+          "split_r": 0.620617,
+          "spearman_brown": 0.765902,
+          "ci_low": 0.586885,
+          "ci_high": 0.870123,
+          "n": 60
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "xa",
+          "split_r": 0.571603,
+          "spearman_brown": 0.727414,
+          "ci_low": 0.526293,
+          "ci_high": 0.847502,
+          "n": 60
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "xg_buildup",
+          "split_r": 0.404668,
+          "spearman_brown": 0.576176,
+          "ci_low": 0.304042,
+          "ci_high": 0.75078,
+          "n": 60
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "xg_chain",
+          "split_r": 0.502862,
+          "spearman_brown": 0.669206,
+          "ci_low": 0.452722,
+          "ci_high": 0.806033,
+          "n": 60
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "metric": "xt_added",
+          "split_r": 0.690136,
+          "spearman_brown": 0.816663,
+          "ci_low": 0.688256,
+          "ci_high": 0.889076,
+          "n": 60
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "box_entries",
+          "split_r": 0.563837,
+          "spearman_brown": 0.721094,
+          "ci_low": 0.390565,
+          "ci_high": 0.881868,
+          "n": 33
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "chances_created",
+          "split_r": 0.322527,
+          "spearman_brown": 0.487743,
+          "ci_low": -0.081691,
+          "ci_high": 0.762382,
+          "n": 33
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "progressive_passes",
+          "split_r": 0.697193,
+          "spearman_brown": 0.821583,
+          "ci_low": 0.612876,
+          "ci_high": 0.936088,
+          "n": 33
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "sca",
+          "split_r": 0.290775,
+          "spearman_brown": 0.450544,
+          "ci_low": -0.193634,
+          "ci_high": 0.75652,
+          "n": 33
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "xa",
+          "split_r": 0.261029,
+          "spearman_brown": 0.413994,
+          "ci_low": -0.133289,
+          "ci_high": 0.712912,
+          "n": 33
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "xg_buildup",
+          "split_r": 0.311497,
+          "spearman_brown": 0.475025,
+          "ci_low": -0.147707,
+          "ci_high": 0.756963,
+          "n": 33
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "xg_chain",
+          "split_r": 0.532086,
+          "spearman_brown": 0.69459,
+          "ci_low": 0.392814,
+          "ci_high": 0.854736,
+          "n": 33
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "metric": "xt_added",
+          "split_r": 0.538102,
+          "spearman_brown": 0.699696,
+          "ci_low": 0.35997,
+          "ci_high": 0.850907,
+          "n": 33
+        }
+      ],
+      "prediction": [
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "chances_created",
+          "target": "assists",
+          "rho": 0.478812,
+          "ci_low": 0.386456,
+          "ci_high": 0.567962,
+          "n": 296
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "sca",
+          "target": "assists",
+          "rho": 0.516118,
+          "ci_low": 0.42652,
+          "ci_high": 0.598714,
+          "n": 296
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "xa",
+          "target": "assists",
+          "rho": 0.471788,
+          "ci_low": 0.374559,
+          "ci_high": 0.559998,
+          "n": 296
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "xt_added",
+          "target": "assists",
+          "rho": 0.350626,
+          "ci_low": 0.23469,
+          "ci_high": 0.454485,
+          "n": 296
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "chances_created",
+          "target": "xa",
+          "rho": 0.721096,
+          "ci_low": 0.660708,
+          "ci_high": 0.772936,
+          "n": 296
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "sca",
+          "target": "xa",
+          "rho": 0.759863,
+          "ci_low": 0.702634,
+          "ci_high": 0.806065,
+          "n": 296
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "xa",
+          "target": "xa",
+          "rho": 0.707564,
+          "ci_low": 0.639934,
+          "ci_high": 0.763072,
+          "n": 296
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "xt_added",
+          "target": "xa",
+          "rho": 0.55342,
+          "ci_low": 0.460932,
+          "ci_high": 0.634373,
+          "n": 296
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "chances_created",
+          "target": "assists",
+          "rho": 0.060206,
+          "ci_low": -0.179869,
+          "ci_high": 0.287557,
+          "n": 57
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "sca",
+          "target": "assists",
+          "rho": 0.072727,
+          "ci_low": -0.181642,
+          "ci_high": 0.303788,
+          "n": 57
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "xa",
+          "target": "assists",
+          "rho": 0.034628,
+          "ci_low": -0.224815,
+          "ci_high": 0.31167,
+          "n": 57
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "xt_added",
+          "target": "assists",
+          "rho": 0.013473,
+          "ci_low": -0.219345,
+          "ci_high": 0.248315,
+          "n": 57
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "chances_created",
+          "target": "xa",
+          "rho": 0.003589,
+          "ci_low": -0.263997,
+          "ci_high": 0.277153,
+          "n": 57
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "sca",
+          "target": "xa",
+          "rho": 0.086037,
+          "ci_low": -0.180279,
+          "ci_high": 0.337071,
+          "n": 57
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "xa",
+          "target": "xa",
+          "rho": -0.019821,
+          "ci_low": -0.302781,
+          "ci_high": 0.250417,
+          "n": 57
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "xt_added",
+          "target": "xa",
+          "rho": 0.172111,
+          "ci_low": -0.090374,
+          "ci_high": 0.402814,
+          "n": 57
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "predictor": "chances_created",
+          "target": "assists",
+          "rho": 0.236329,
+          "ci_low": -0.034462,
+          "ci_high": 0.500629,
+          "n": 52
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "predictor": "sca",
+          "target": "assists",
+          "rho": 0.333359,
+          "ci_low": 0.070911,
+          "ci_high": 0.563034,
+          "n": 52
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "predictor": "xa",
+          "target": "assists",
+          "rho": 0.166918,
+          "ci_low": -0.111387,
+          "ci_high": 0.449899,
+          "n": 52
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "predictor": "xt_added",
+          "target": "assists",
+          "rho": 0.36941,
+          "ci_low": 0.092119,
+          "ci_high": 0.601937,
+          "n": 52
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "predictor": "chances_created",
+          "target": "xa",
+          "rho": 0.420545,
+          "ci_low": 0.19074,
+          "ci_high": 0.611497,
+          "n": 52
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "predictor": "sca",
+          "target": "xa",
+          "rho": 0.493938,
+          "ci_low": 0.255267,
+          "ci_high": 0.674113,
+          "n": 52
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "predictor": "xa",
+          "target": "xa",
+          "rho": 0.302451,
+          "ci_low": 0.057003,
+          "ci_high": 0.525124,
+          "n": 52
+        },
+        {
+          "group_key": "FB",
+          "merged_from": "FB",
+          "predictor": "xt_added",
+          "target": "xa",
+          "rho": 0.442196,
+          "ci_low": 0.179839,
+          "ci_high": 0.666396,
+          "n": 52
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "predictor": "chances_created",
+          "target": "assists",
+          "rho": 0.436749,
+          "ci_low": 0.075718,
+          "ci_high": 0.680965,
+          "n": 31
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "predictor": "sca",
+          "target": "assists",
+          "rho": 0.379672,
+          "ci_low": 0.038638,
+          "ci_high": 0.647161,
+          "n": 31
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "predictor": "xa",
+          "target": "assists",
+          "rho": 0.326619,
+          "ci_low": -0.032861,
+          "ci_high": 0.605576,
+          "n": 31
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "predictor": "xt_added",
+          "target": "assists",
+          "rho": 0.265016,
+          "ci_low": -0.098017,
+          "ci_high": 0.545821,
+          "n": 31
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "predictor": "chances_created",
+          "target": "xa",
+          "rho": 0.351968,
+          "ci_low": 0.017784,
+          "ci_high": 0.618237,
+          "n": 31
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "predictor": "sca",
+          "target": "xa",
+          "rho": 0.428658,
+          "ci_low": 0.109984,
+          "ci_high": 0.68088,
+          "n": 31
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "predictor": "xa",
+          "target": "xa",
+          "rho": 0.387488,
+          "ci_low": 0.05443,
+          "ci_high": 0.643947,
+          "n": 31
+        },
+        {
+          "group_key": "DM+CM",
+          "merged_from": "DM,CM",
+          "predictor": "xt_added",
+          "target": "xa",
+          "rho": 0.339253,
+          "ci_low": -0.023523,
+          "ci_high": 0.633532,
+          "n": 31
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "predictor": "chances_created",
+          "target": "assists",
+          "rho": 0.134413,
+          "ci_low": -0.160403,
+          "ci_high": 0.406616,
+          "n": 59
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "predictor": "sca",
+          "target": "assists",
+          "rho": 0.185099,
+          "ci_low": -0.114064,
+          "ci_high": 0.440965,
+          "n": 59
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "predictor": "xa",
+          "target": "assists",
+          "rho": 0.143626,
+          "ci_low": -0.134908,
+          "ci_high": 0.403949,
+          "n": 59
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "predictor": "xt_added",
+          "target": "assists",
+          "rho": 0.182338,
+          "ci_low": -0.106088,
+          "ci_high": 0.457696,
+          "n": 59
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "predictor": "chances_created",
+          "target": "xa",
+          "rho": 0.365693,
+          "ci_low": 0.098514,
+          "ci_high": 0.581795,
+          "n": 59
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "predictor": "sca",
+          "target": "xa",
+          "rho": 0.447925,
+          "ci_low": 0.190295,
+          "ci_high": 0.65181,
+          "n": 59
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "predictor": "xa",
+          "target": "xa",
+          "rho": 0.412157,
+          "ci_low": 0.17482,
+          "ci_high": 0.603507,
+          "n": 59
+        },
+        {
+          "group_key": "AM+W",
+          "merged_from": "AM,W",
+          "predictor": "xt_added",
+          "target": "xa",
+          "rho": 0.386265,
+          "ci_low": 0.119637,
+          "ci_high": 0.621369,
+          "n": 59
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "predictor": "chances_created",
+          "target": "assists",
+          "rho": -0.127455,
+          "ci_low": -0.46177,
+          "ci_high": 0.241007,
+          "n": 31
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "predictor": "sca",
+          "target": "assists",
+          "rho": -0.14313,
+          "ci_low": -0.463165,
+          "ci_high": 0.21112,
+          "n": 31
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "predictor": "xa",
+          "target": "assists",
+          "rho": -0.049497,
+          "ci_low": -0.396966,
+          "ci_high": 0.315706,
+          "n": 31
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "predictor": "xt_added",
+          "target": "assists",
+          "rho": -0.247074,
+          "ci_low": -0.567347,
+          "ci_high": 0.133041,
+          "n": 31
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "predictor": "chances_created",
+          "target": "xa",
+          "rho": 0.088306,
+          "ci_low": -0.293267,
+          "ci_high": 0.439569,
+          "n": 31
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "predictor": "sca",
+          "target": "xa",
+          "rho": 0.116935,
+          "ci_low": -0.205124,
+          "ci_high": 0.404446,
+          "n": 31
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "predictor": "xa",
+          "target": "xa",
+          "rho": 0.166532,
+          "ci_low": -0.245697,
+          "ci_high": 0.531821,
+          "n": 31
+        },
+        {
+          "group_key": "ST",
+          "merged_from": "ST",
+          "predictor": "xt_added",
+          "target": "xa",
+          "rho": -0.112903,
+          "ci_low": -0.489786,
+          "ci_high": 0.28431,
+          "n": 31
+        }
+      ],
+      "team_effects": [
+        {
+          "metric": "adjusted_chances",
+          "eta_squared": 0.00898,
+          "icc": 0.0,
+          "n_players": 305,
+          "n_teams": 20
+        },
+        {
+          "metric": "box_entries",
+          "eta_squared": 0.055978,
+          "icc": 0.023691,
+          "n_players": 305,
+          "n_teams": 20
+        },
+        {
+          "metric": "chances_created",
+          "eta_squared": 0.053195,
+          "icc": 0.024108,
+          "n_players": 305,
+          "n_teams": 20
+        },
+        {
+          "metric": "progressive_passes",
+          "eta_squared": 0.093606,
+          "icc": 0.011074,
+          "n_players": 305,
+          "n_teams": 20
+        },
+        {
+          "metric": "sca",
+          "eta_squared": 0.064264,
+          "icc": 0.019969,
+          "n_players": 305,
+          "n_teams": 20
+        },
+        {
+          "metric": "xa",
+          "eta_squared": 0.075398,
+          "icc": 0.016126,
+          "n_players": 305,
+          "n_teams": 20
+        },
+        {
+          "metric": "xg_buildup",
+          "eta_squared": 0.520354,
+          "icc": 0.498824,
+          "n_players": 305,
+          "n_teams": 20
+        },
+        {
+          "metric": "xg_chain",
+          "eta_squared": 0.368889,
+          "icc": 0.338021,
+          "n_players": 305,
+          "n_teams": 20
+        },
+        {
+          "metric": "xt_added",
+          "eta_squared": 0.058035,
+          "icc": 0.023073,
+          "n_players": 305,
+          "n_teams": 20
+        }
+      ],
+      "rank_shifts": [],
+      "receiver": {
+        "rho": 0.205398,
+        "ci_low": 0.184546,
+        "ci_high": 0.225701,
+        "n_passes": 7571,
+        "n_receivers": 164,
+        "bands": [
+          {
+            "band": "low",
+            "receivers": 55,
+            "passes": 2266,
+            "key_pass_rate": 0.227273,
+            "shot_rate": 0.241836
+          },
+          {
+            "band": "middle",
+            "receivers": 54,
+            "passes": 2462,
+            "key_pass_rate": 0.375305,
+            "shot_rate": 0.391552
+          },
+          {
+            "band": "high",
+            "receivers": 55,
+            "passes": 2843,
+            "key_pass_rate": 0.529019,
+            "shot_rate": 0.55153
+          }
+        ]
+      }
+    },
+    "wsl2020": {
+      "key": "wsl2020",
+      "name": "FA Women's Super League 2020/21",
+      "role": "replication",
+      "players_in_study": 138,
+      "mixed": 41,
+      "groups": [
+        {
+          "key": "CB",
+          "label": "Centre-backs",
+          "players": 25,
+          "chart_players": 25,
+          "chances": 107,
+          "dead_ball_share": 0.214953,
+          "cross_share": 0.102804,
+          "low_quality_share": 0.364486,
+          "open_play_share": 0.700935,
+          "median_xa": 0.071005
+        },
+        {
+          "key": "FB",
+          "label": "Fullbacks",
+          "players": 24,
+          "chart_players": 24,
+          "chances": 278,
+          "dead_ball_share": 0.323741,
+          "cross_share": 0.31295,
+          "low_quality_share": 0.395683,
+          "open_play_share": 0.406475,
+          "median_xa": 0.063604
+        },
+        {
+          "key": "DM",
+          "label": "Defensive midfielders",
+          "players": 10,
+          "chart_players": 10,
+          "chances": 83,
+          "dead_ball_share": 0.168675,
+          "cross_share": 0.096386,
+          "low_quality_share": 0.445783,
+          "open_play_share": 0.759036,
+          "median_xa": 0.053989
+        },
+        {
+          "key": "CM",
+          "label": "Central midfielders",
+          "players": 5,
+          "chart_players": 5,
+          "chances": 91,
+          "dead_ball_share": 0.10989,
+          "cross_share": 0.098901,
+          "low_quality_share": 0.307692,
+          "open_play_share": 0.813187,
+          "median_xa": 0.078573
+        },
+        {
+          "key": "AM",
+          "label": "Attacking midfielders",
+          "players": 1,
+          "chart_players": 1,
+          "chances": 12,
+          "dead_ball_share": 0.0,
+          "cross_share": 0.416667,
+          "low_quality_share": 0.333333,
+          "open_play_share": 0.583333,
+          "median_xa": 0.096888
+        },
+        {
+          "key": "W",
+          "label": "Wingers",
+          "players": 18,
+          "chart_players": 18,
+          "chances": 314,
+          "dead_ball_share": 0.105096,
+          "cross_share": 0.350318,
+          "low_quality_share": 0.267516,
+          "open_play_share": 0.557325,
+          "median_xa": 0.085175
+        },
+        {
+          "key": "ST",
+          "label": "Strikers",
+          "players": 14,
+          "chart_players": 14,
+          "chances": 161,
+          "dead_ball_share": 0.0,
+          "cross_share": 0.173913,
+          "low_quality_share": 0.329193,
+          "open_play_share": 0.826087,
+          "median_xa": 0.075363
+        }
+      ],
+      "correlations": [
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "box_entries",
+          "rho": 0.85355,
+          "ci_low": 0.78161,
+          "ci_high": 0.900439,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "progressive_passes",
+          "rho": 0.506417,
+          "ci_low": 0.361392,
+          "ci_high": 0.626044,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "sca",
+          "rho": 0.948615,
+          "ci_low": 0.92113,
+          "ci_high": 0.962781,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xa",
+          "rho": 0.93387,
+          "ci_low": 0.901457,
+          "ci_high": 0.953518,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xg_buildup",
+          "rho": 0.494074,
+          "ci_low": 0.346595,
+          "ci_high": 0.609336,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xg_chain",
+          "rho": 0.716509,
+          "ci_low": 0.611782,
+          "ci_high": 0.793726,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xt_added",
+          "rho": 0.655352,
+          "ci_low": 0.525324,
+          "ci_high": 0.753888,
+          "n": 138
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "box_entries",
+          "rho": 0.761887,
+          "ci_low": 0.5138,
+          "ci_high": 0.904754,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "progressive_passes",
+          "rho": 0.606621,
+          "ci_low": 0.249112,
+          "ci_high": 0.825311,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "sca",
+          "rho": 0.793688,
+          "ci_low": 0.510947,
+          "ci_high": 0.944928,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xa",
+          "rho": 0.893683,
+          "ci_low": 0.712727,
+          "ci_high": 0.962863,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xg_buildup",
+          "rho": 0.506544,
+          "ci_low": 0.152566,
+          "ci_high": 0.751421,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xg_chain",
+          "rho": 0.56736,
+          "ci_low": 0.220225,
+          "ci_high": 0.787529,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xt_added",
+          "rho": 0.678984,
+          "ci_low": 0.359205,
+          "ci_high": 0.862909,
+          "n": 25
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "box_entries",
+          "rho": 0.749121,
+          "ci_low": 0.482999,
+          "ci_high": 0.900713,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "progressive_passes",
+          "rho": 0.651337,
+          "ci_low": 0.309702,
+          "ci_high": 0.867584,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "sca",
+          "rho": 0.901604,
+          "ci_low": 0.748385,
+          "ci_high": 0.966258,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "xa",
+          "rho": 0.777846,
+          "ci_low": 0.557532,
+          "ci_high": 0.913572,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "xg_buildup",
+          "rho": 0.640336,
+          "ci_low": 0.345375,
+          "ci_high": 0.816125,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "xg_chain",
+          "rho": 0.758594,
+          "ci_low": 0.510837,
+          "ci_high": 0.887766,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "xt_added",
+          "rho": 0.721925,
+          "ci_low": 0.453947,
+          "ci_high": 0.879703,
+          "n": 34
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "box_entries",
+          "rho": 0.760149,
+          "ci_low": 0.537538,
+          "ci_high": 0.880424,
+          "n": 38
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "progressive_passes",
+          "rho": 0.81092,
+          "ci_low": 0.639126,
+          "ci_high": 0.901776,
+          "n": 38
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "sca",
+          "rho": 0.916183,
+          "ci_low": 0.802732,
+          "ci_high": 0.960331,
+          "n": 38
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "xa",
+          "rho": 0.929752,
+          "ci_low": 0.831466,
+          "ci_high": 0.965108,
+          "n": 38
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "xg_buildup",
+          "rho": 0.738483,
+          "ci_low": 0.546295,
+          "ci_high": 0.844993,
+          "n": 38
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "xg_chain",
+          "rho": 0.8072,
+          "ci_low": 0.660566,
+          "ci_high": 0.887308,
+          "n": 38
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "xt_added",
+          "rho": 0.664077,
+          "ci_low": 0.429933,
+          "ci_high": 0.816337,
+          "n": 38
+        }
+      ],
+      "reliability": [
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "box_entries",
+          "split_r": 0.864557,
+          "spearman_brown": 0.927359,
+          "ci_low": 0.890804,
+          "ci_high": 0.950257,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "chances_created",
+          "split_r": 0.726192,
+          "spearman_brown": 0.84138,
+          "ci_low": 0.769081,
+          "ci_high": 0.893182,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "progressive_passes",
+          "split_r": 0.835996,
+          "spearman_brown": 0.910673,
+          "ci_low": 0.868815,
+          "ci_high": 0.939123,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "sca",
+          "split_r": 0.809525,
+          "spearman_brown": 0.894738,
+          "ci_low": 0.851062,
+          "ci_high": 0.923305,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xa",
+          "split_r": 0.644109,
+          "spearman_brown": 0.783535,
+          "ci_low": 0.687359,
+          "ci_high": 0.847959,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xg_buildup",
+          "split_r": 0.734135,
+          "spearman_brown": 0.846687,
+          "ci_low": 0.778394,
+          "ci_high": 0.89052,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xg_chain",
+          "split_r": 0.824224,
+          "spearman_brown": 0.903643,
+          "ci_low": 0.861768,
+          "ci_high": 0.930091,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "metric": "xt_added",
+          "split_r": 0.795337,
+          "spearman_brown": 0.886003,
+          "ci_low": 0.837743,
+          "ci_high": 0.919782,
+          "n": 138
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "box_entries",
+          "split_r": 0.415551,
+          "spearman_brown": 0.587122,
+          "ci_low": -0.053454,
+          "ci_high": 0.857272,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "chances_created",
+          "split_r": 0.443716,
+          "spearman_brown": 0.614686,
+          "ci_low": 0.016315,
+          "ci_high": 0.876512,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "progressive_passes",
+          "split_r": 0.761538,
+          "spearman_brown": 0.864629,
+          "ci_low": 0.634545,
+          "ci_high": 0.960814,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "sca",
+          "split_r": 0.516638,
+          "spearman_brown": 0.681294,
+          "ci_low": 0.201515,
+          "ci_high": 0.884922,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xa",
+          "split_r": 0.427674,
+          "spearman_brown": 0.59912,
+          "ci_low": -0.025872,
+          "ci_high": 0.861717,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xg_buildup",
+          "split_r": 0.837692,
+          "spearman_brown": 0.911679,
+          "ci_low": 0.783275,
+          "ci_high": 0.953042,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xg_chain",
+          "split_r": 0.828462,
+          "spearman_brown": 0.906184,
+          "ci_low": 0.785404,
+          "ci_high": 0.951978,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "metric": "xt_added",
+          "split_r": 0.569231,
+          "spearman_brown": 0.72549,
+          "ci_low": 0.249634,
+          "ci_high": 0.91787,
+          "n": 25
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "box_entries",
+          "split_r": 0.721229,
+          "spearman_brown": 0.838039,
+          "ci_low": 0.653927,
+          "ci_high": 0.929377,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "chances_created",
+          "split_r": 0.372832,
+          "spearman_brown": 0.543158,
+          "ci_low": 0.036734,
+          "ci_high": 0.786854,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "progressive_passes",
+          "split_r": 0.842934,
+          "spearman_brown": 0.914774,
+          "ci_low": 0.820104,
+          "ci_high": 0.961853,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "sca",
+          "split_r": 0.760733,
+          "spearman_brown": 0.86411,
+          "ci_low": 0.703759,
+          "ci_high": 0.937101,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "xa",
+          "split_r": 0.312018,
+          "spearman_brown": 0.47563,
+          "ci_low": -0.005911,
+          "ci_high": 0.713661,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "xg_buildup",
+          "split_r": 0.777235,
+          "spearman_brown": 0.874656,
+          "ci_low": 0.715939,
+          "ci_high": 0.938853,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "xg_chain",
+          "split_r": 0.765317,
+          "spearman_brown": 0.867059,
+          "ci_low": 0.720593,
+          "ci_high": 0.927389,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "metric": "xt_added",
+          "split_r": 0.777235,
+          "spearman_brown": 0.874656,
+          "ci_low": 0.721625,
+          "ci_high": 0.938418,
+          "n": 34
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "box_entries",
+          "split_r": 0.853813,
+          "spearman_brown": 0.921143,
+          "ci_low": 0.827915,
+          "ci_high": 0.960939,
+          "n": 38
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "chances_created",
+          "split_r": 0.781377,
+          "spearman_brown": 0.877273,
+          "ci_low": 0.741957,
+          "ci_high": 0.938369,
+          "n": 38
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "progressive_passes",
+          "split_r": 0.870008,
+          "spearman_brown": 0.930486,
+          "ci_low": 0.872506,
+          "ci_high": 0.956593,
+          "n": 38
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "sca",
+          "split_r": 0.77503,
+          "spearman_brown": 0.873259,
+          "ci_low": 0.746723,
+          "ci_high": 0.931637,
+          "n": 38
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "xa",
+          "split_r": 0.646132,
+          "spearman_brown": 0.785031,
+          "ci_low": 0.55435,
+          "ci_high": 0.898924,
+          "n": 38
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "xg_buildup",
+          "split_r": 0.574571,
+          "spearman_brown": 0.729812,
+          "ci_low": 0.488123,
+          "ci_high": 0.854469,
+          "n": 38
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "xg_chain",
+          "split_r": 0.774811,
+          "spearman_brown": 0.87312,
+          "ci_low": 0.743443,
+          "ci_high": 0.92806,
+          "n": 38
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "metric": "xt_added",
+          "split_r": 0.791881,
+          "spearman_brown": 0.883854,
+          "ci_low": 0.767198,
+          "ci_high": 0.94273,
+          "n": 38
+        }
+      ],
+      "prediction": [
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "chances_created",
+          "target": "assists",
+          "rho": 0.352638,
+          "ci_low": 0.191639,
+          "ci_high": 0.499859,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "sca",
+          "target": "assists",
+          "rho": 0.397944,
+          "ci_low": 0.240711,
+          "ci_high": 0.5391,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "xa",
+          "target": "assists",
+          "rho": 0.392472,
+          "ci_low": 0.239211,
+          "ci_high": 0.529789,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "xt_added",
+          "target": "assists",
+          "rho": 0.295975,
+          "ci_low": 0.11143,
+          "ci_high": 0.460382,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "chances_created",
+          "target": "xa",
+          "rho": 0.647495,
+          "ci_low": 0.535757,
+          "ci_high": 0.732713,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "sca",
+          "target": "xa",
+          "rho": 0.687697,
+          "ci_low": 0.5843,
+          "ci_high": 0.765013,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "xa",
+          "target": "xa",
+          "rho": 0.677173,
+          "ci_low": 0.574926,
+          "ci_high": 0.750406,
+          "n": 138
+        },
+        {
+          "group_key": "overall",
+          "merged_from": "",
+          "predictor": "xt_added",
+          "target": "xa",
+          "rho": 0.462875,
+          "ci_low": 0.303698,
+          "ci_high": 0.599058,
+          "n": 138
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "chances_created",
+          "target": "assists",
+          "rho": -0.191017,
+          "ci_low": -0.480173,
+          "ci_high": 0.150546,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "sca",
+          "target": "assists",
+          "rho": -0.067819,
+          "ci_low": -0.379251,
+          "ci_high": 0.262633,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "xa",
+          "target": "assists",
+          "rho": -0.101988,
+          "ci_low": -0.438944,
+          "ci_high": 0.264932,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "xt_added",
+          "target": "assists",
+          "rho": -0.211321,
+          "ci_low": -0.565371,
+          "ci_high": 0.147959,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "chances_created",
+          "target": "xa",
+          "rho": 0.064231,
+          "ci_low": -0.342081,
+          "ci_high": 0.473996,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "sca",
+          "target": "xa",
+          "rho": 0.185647,
+          "ci_low": -0.226487,
+          "ci_high": 0.558615,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "xa",
+          "target": "xa",
+          "rho": 0.119739,
+          "ci_low": -0.282896,
+          "ci_high": 0.507198,
+          "n": 25
+        },
+        {
+          "group_key": "CB",
+          "merged_from": "CB",
+          "predictor": "xt_added",
+          "target": "xa",
+          "rho": 0.042208,
+          "ci_low": -0.341966,
+          "ci_high": 0.435423,
+          "n": 25
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "predictor": "chances_created",
+          "target": "assists",
+          "rho": 0.101222,
+          "ci_low": -0.291866,
+          "ci_high": 0.464339,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "predictor": "sca",
+          "target": "assists",
+          "rho": 0.157465,
+          "ci_low": -0.21361,
+          "ci_high": 0.484792,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "predictor": "xa",
+          "target": "assists",
+          "rho": 0.239536,
+          "ci_low": -0.124714,
+          "ci_high": 0.547935,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "predictor": "xt_added",
+          "target": "assists",
+          "rho": 0.084045,
+          "ci_low": -0.347386,
+          "ci_high": 0.467835,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "predictor": "chances_created",
+          "target": "xa",
+          "rho": 0.363915,
+          "ci_low": -0.004761,
+          "ci_high": 0.656274,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "predictor": "sca",
+          "target": "xa",
+          "rho": 0.52808,
+          "ci_low": 0.156311,
+          "ci_high": 0.790925,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "predictor": "xa",
+          "target": "xa",
+          "rho": 0.509909,
+          "ci_low": 0.2054,
+          "ci_high": 0.718107,
+          "n": 34
+        },
+        {
+          "group_key": "FB+DM",
+          "merged_from": "FB,DM",
+          "predictor": "xt_added",
+          "target": "xa",
+          "rho": 0.290283,
+          "ci_low": -0.08234,
+          "ci_high": 0.603527,
+          "n": 34
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "predictor": "chances_created",
+          "target": "assists",
+          "rho": 0.240908,
+          "ci_low": -0.101812,
+          "ci_high": 0.556004,
+          "n": 37
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "predictor": "sca",
+          "target": "assists",
+          "rho": 0.354861,
+          "ci_low": 0.036689,
+          "ci_high": 0.620783,
+          "n": 37
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "predictor": "xa",
+          "target": "assists",
+          "rho": 0.268185,
+          "ci_low": -0.090218,
+          "ci_high": 0.565263,
+          "n": 37
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "predictor": "xt_added",
+          "target": "assists",
+          "rho": 0.204963,
+          "ci_low": -0.178218,
+          "ci_high": 0.565861,
+          "n": 37
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "predictor": "chances_created",
+          "target": "xa",
+          "rho": 0.681525,
+          "ci_low": 0.422242,
+          "ci_high": 0.830693,
+          "n": 37
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "predictor": "sca",
+          "target": "xa",
+          "rho": 0.770197,
+          "ci_low": 0.557336,
+          "ci_high": 0.888775,
+          "n": 37
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "predictor": "xa",
+          "target": "xa",
+          "rho": 0.67785,
+          "ci_low": 0.389889,
+          "ci_high": 0.843473,
+          "n": 37
+        },
+        {
+          "group_key": "CM+AM+W+ST",
+          "merged_from": "CM,AM,W,ST",
+          "predictor": "xt_added",
+          "target": "xa",
+          "rho": 0.510106,
+          "ci_low": 0.182097,
+          "ci_high": 0.770276,
+          "n": 37
+        }
+      ],
+      "team_effects": [
+        {
+          "metric": "adjusted_chances",
+          "eta_squared": 0.03284,
+          "icc": 0.5,
+          "n_players": 138,
+          "n_teams": 12
+        },
+        {
+          "metric": "box_entries",
+          "eta_squared": 0.267718,
+          "icc": 0.21599,
+          "n_players": 138,
+          "n_teams": 12
+        },
+        {
+          "metric": "chances_created",
+          "eta_squared": 0.313695,
+          "icc": 0.265443,
+          "n_players": 138,
+          "n_teams": 12
+        },
+        {
+          "metric": "progressive_passes",
+          "eta_squared": 0.356506,
+          "icc": 0.314719,
+          "n_players": 138,
+          "n_teams": 12
+        },
+        {
+          "metric": "sca",
+          "eta_squared": 0.382478,
+          "icc": 0.342803,
+          "n_players": 138,
+          "n_teams": 12
+        },
+        {
+          "metric": "xa",
+          "eta_squared": 0.351142,
+          "icc": 0.309019,
+          "n_players": 138,
+          "n_teams": 12
+        },
+        {
+          "metric": "xg_buildup",
+          "eta_squared": 0.833362,
+          "icc": 0.829943,
+          "n_players": 138,
+          "n_teams": 12
+        },
+        {
+          "metric": "xg_chain",
+          "eta_squared": 0.837283,
+          "icc": 0.833304,
+          "n_players": 138,
+          "n_teams": 12
+        },
+        {
+          "metric": "xt_added",
+          "eta_squared": 0.289954,
+          "icc": 0.241768,
+          "n_players": 138,
+          "n_teams": 12
+        }
+      ],
+      "rank_shifts": [],
+      "receiver": {
+        "rho": 0.146444,
+        "ci_low": 0.101686,
+        "ci_high": 0.187663,
+        "n_passes": 2073,
+        "n_receivers": 53,
+        "bands": [
+          {
+            "band": "low",
+            "receivers": 19,
+            "passes": 651,
+            "key_pass_rate": 0.262673,
+            "shot_rate": 0.270353
+          },
+          {
+            "band": "middle",
+            "receivers": 16,
+            "passes": 609,
+            "key_pass_rate": 0.385878,
+            "shot_rate": 0.413793
+          },
+          {
+            "band": "high",
+            "receivers": 18,
+            "passes": 813,
+            "key_pass_rate": 0.527675,
+            "shot_rate": 0.539975
+          }
+        ]
+      }
+    }
+  }
+}

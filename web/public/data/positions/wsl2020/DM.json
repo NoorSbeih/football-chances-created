@@ -1,0 +1,127 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "group": "DM",
+  "label": "Defensive midfielders",
+  "players": [
+    {
+      "id": 4658,
+      "name": "Keira Walsh",
+      "team": "Manchester City WFC",
+      "minutes": 1908.8,
+      "primary_minutes": 1811.5,
+      "chances_per_90": 0.745239,
+      "xt_per_90": 0.101907,
+      "xa_per_90": 0.093229,
+      "profile": true
+    },
+    {
+      "id": 4865,
+      "name": "Josie Green",
+      "team": "Tottenham Hotspur Women",
+      "minutes": 1074.8,
+      "primary_minutes": 810.8,
+      "chances_per_90": 0.222009,
+      "xt_per_90": 0.00681,
+      "xa_per_90": 0.013474,
+      "profile": false
+    },
+    {
+      "id": 5078,
+      "name": "Alanna Stephanie Kennedy",
+      "team": "Tottenham Hotspur Women",
+      "minutes": 1688.4,
+      "primary_minutes": 1381.2,
+      "chances_per_90": 0.390952,
+      "xt_per_90": 0.026218,
+      "xa_per_90": 0.022974,
+      "profile": true
+    },
+    {
+      "id": 10405,
+      "name": "Lia Wälti",
+      "team": "Arsenal WFC",
+      "minutes": 1668.9,
+      "primary_minutes": 1060.9,
+      "chances_per_90": 0.763518,
+      "xt_per_90": 0.112143,
+      "xa_per_90": 0.094415,
+      "profile": true
+    },
+    {
+      "id": 15565,
+      "name": "Marisa Ewers",
+      "team": "Aston Villa",
+      "minutes": 1386.2,
+      "primary_minutes": 964.5,
+      "chances_per_90": 0.093308,
+      "xt_per_90": 0.05319,
+      "xa_per_90": 0.01884,
+      "profile": false
+    },
+    {
+      "id": 15648,
+      "name": "Melanie Leupolz",
+      "team": "Chelsea FCW",
+      "minutes": 1515.1,
+      "primary_minutes": 1363.5,
+      "chances_per_90": 0.792095,
+      "xt_per_90": 0.035613,
+      "xa_per_90": 0.041606,
+      "profile": true
+    },
+    {
+      "id": 18147,
+      "name": "Kate Longhurst",
+      "team": "West Ham United LFC",
+      "minutes": 1515.5,
+      "primary_minutes": 964.2,
+      "chances_per_90": 0.186683,
+      "xt_per_90": 0.049508,
+      "xa_per_90": 0.06182,
+      "profile": true
+    },
+    {
+      "id": 19501,
+      "name": "Hayley Ladd",
+      "team": "Manchester United W",
+      "minutes": 1196.3,
+      "primary_minutes": 819.1,
+      "chances_per_90": 0.549412,
+      "xt_per_90": 0.06604,
+      "xa_per_90": 0.17339,
+      "profile": false
+    },
+    {
+      "id": 23413,
+      "name": "Megan Connolly",
+      "team": "Brighton & Hove Albion WFC",
+      "minutes": 1322.2,
+      "primary_minutes": 806.6,
+      "chances_per_90": 0.66947,
+      "xt_per_90": 0.071175,
+      "xa_per_90": 0.048859,
+      "profile": false
+    },
+    {
+      "id": 31540,
+      "name": "Katie Zelem",
+      "team": "Manchester United W",
+      "minutes": 1352.3,
+      "primary_minutes": 964.6,
+      "chances_per_90": 2.332606,
+      "xt_per_90": 0.26801,
+      "xa_per_90": 0.151398,
+      "profile": false
+    }
+  ],
+  "composition": {
+    "players": 10,
+    "chances": 83,
+    "dead_ball_share": 0.168675,
+    "cross_share": 0.096386,
+    "low_quality_share": 0.445783,
+    "open_play_share": 0.759036,
+    "median_xa": 0.053989
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 10180,
+  "name": "Ellen White",
+  "team": "Manchester City WFC",
+  "minutes": 1614.0,
+  "primary_minutes": 1613.0,
+  "group": "ST",
+  "group_label": "Strikers",
+  "peers": 14,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.591423,
+      "percentile": 100
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 0.725365,
+      "percentile": 29
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.781162,
+      "percentile": 21
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.725365,
+      "percentile": 43
+    }
+  ]
+}

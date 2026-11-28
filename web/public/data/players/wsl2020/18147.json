@@ -1,0 +1,42 @@
+{
+  "sample": "wsl2020",
+  "sample_name": "FA Women's Super League 2020/21",
+  "id": 18147,
+  "name": "Kate Longhurst",
+  "team": "West Ham United LFC",
+  "minutes": 1515.5,
+  "primary_minutes": 964.2,
+  "group": "DM",
+  "group_label": "Defensive midfielders",
+  "peers": 10,
+  "bars": [
+    {
+      "key": "xg_buildup",
+      "label": "Build-up",
+      "detail": "xGBuildup per 90",
+      "per_90": 0.165753,
+      "percentile": 40
+    },
+    {
+      "key": "progressive_passes",
+      "label": "Progression",
+      "detail": "Progressive passes per 90",
+      "per_90": 2.053508,
+      "percentile": 50
+    },
+    {
+      "key": "box_entries",
+      "label": "Entry",
+      "detail": "Box entries per 90",
+      "per_90": 0.186683,
+      "percentile": 20
+    },
+    {
+      "key": "chances_created",
+      "label": "Final pass",
+      "detail": "Chances created per 90",
+      "per_90": 0.186683,
+      "percentile": 20
+    }
+  ]
+}
