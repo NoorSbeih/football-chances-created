@@ -173,6 +173,37 @@ export type Profile = {
   bars: ProfileBar[];
 };
 
+export type FrameGroup = {
+  key: string;
+  label: string;
+  framed: number;
+  line_breaking: number;
+  line_breaking_key_passes: number;
+  line_breaking_rate: number | null;
+  other_final_third: number;
+  other_final_third_key_passes: number;
+  other_final_third_rate: number | null;
+  line_breaking_receiver_space: number | null;
+  other_final_third_receiver_space: number | null;
+};
+
+export type FrameSample = {
+  key: string;
+  name: string;
+  matches: number;
+  completed_passes: number;
+  framed_passes: number;
+  unplaced: number;
+  line_breaking: number;
+  groups: FrameGroup[];
+};
+
+export type FramesFile = {
+  line_break_defenders: number;
+  final_third_x: number;
+  samples: FrameSample[];
+};
+
 export type GridCell = {
   x: number;
   y: number;

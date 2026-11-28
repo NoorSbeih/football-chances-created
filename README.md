@@ -43,7 +43,7 @@ Women's Super League 2020/21, 131 matches, 138 players. The agreement with xA ca
 |---|---|---|
 | Premier League 2015/16 | Main study | The only full men's league season in the open data |
 | FA Women's Super League 2020/21 | Replication | A second full league season |
-| World Cup 2022, Euro 2020, Euro 2024 | Not built yet | Freeze frames, for line-breaking passes |
+| World Cup 2022, Euro 2020, Euro 2024 | 360 add-on, pooled | Freeze frames, for line-breaking passes. Not mixed into the league results |
 
 La Liga, the Bundesliga, and Ligue 1 seasons in the open data are one club's matches, so they are not used.
 

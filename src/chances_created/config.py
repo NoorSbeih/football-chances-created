@@ -53,6 +53,8 @@ class Study:
     xt_min_actions: int
     bootstrap_draws: int
     receiver_min_receptions: int
+    line_break_defenders: int
+    final_third_x: float
 
 
 def _load(path: Path) -> dict:
@@ -140,6 +142,7 @@ def load_study(config_path: Path = STUDY_PATH) -> Study:
     xt = _require_mapping(document, "xt", config_path)
     analysis = _require_mapping(document, "analysis", config_path)
     receiver = _require_mapping(document, "receiver", config_path)
+    frames = _require_mapping(document, "frames", config_path)
     dead_ball = key_pass.get("dead_ball_types")
     if not isinstance(dead_ball, list) or not dead_ball:
         raise ConfigError("study.yaml key_pass.dead_ball_types must be a list")
@@ -162,6 +165,8 @@ def load_study(config_path: Path = STUDY_PATH) -> Study:
         xt_min_actions=int(xt["min_actions"]),
         bootstrap_draws=int(analysis["bootstrap_draws"]),
         receiver_min_receptions=int(receiver["min_receptions"]),
+        line_break_defenders=int(frames["defenders_bypassed"]),
+        final_third_x=float(frames["final_third_x"]),
     )
 
 
@@ -179,6 +184,10 @@ def events_dir(root: Path, competition_key: str) -> Path:
 
 def lineups_dir(root: Path, competition_key: str) -> Path:
     return raw_dir(root, competition_key) / "lineups"
+
+
+def frames_dir(root: Path, competition_key: str) -> Path:
+    return raw_dir(root, competition_key) / "frames"
 
 
 def database_path(root: Path) -> Path:

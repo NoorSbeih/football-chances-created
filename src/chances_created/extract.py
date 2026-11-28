@@ -18,11 +18,12 @@ import numpy as np
 import pandas as pd
 import requests
 
-from chances_created.config import events_dir, lineups_dir, matches_path
+from chances_created.config import events_dir, frames_dir, lineups_dir, matches_path
 
 EventFetcher = Callable[[int], pd.DataFrame]
 LineupFetcher = Callable[[int], pd.DataFrame]
 MatchFetcher = Callable[[int, int], pd.DataFrame]
+FrameFetcher = Callable[[int], pd.DataFrame]
 
 
 @dataclass(frozen=True)
@@ -31,11 +32,15 @@ class ExtractResult:
     matches_http: bool
     event_http_fetches: int
     lineup_http_fetches: int
+    frame_http_fetches: int = 0
 
     @property
     def from_cache(self) -> bool:
         return (
-            not self.matches_http and self.event_http_fetches == 0 and self.lineup_http_fetches == 0
+            not self.matches_http
+            and self.event_http_fetches == 0
+            and self.lineup_http_fetches == 0
+            and self.frame_http_fetches == 0
         )
 
 
@@ -61,6 +66,15 @@ class StatsBombClient:
         raw = _retry(lambda: public.lineups(match_id))
         return flatten_lineups(raw, match_id)
 
+    def frames(self, match_id: int) -> pd.DataFrame:
+        from statsbombpy import sb
+
+        _silence_open_data_warning()
+        frame = _retry(lambda: sb.frames(match_id=match_id))
+        if not isinstance(frame, pd.DataFrame):
+            raise TypeError(f"match {match_id} frames were not a table")
+        return frame
+
 
 def extract_competition(
     *,
@@ -68,15 +82,18 @@ def extract_competition(
     competition_id: int,
     season_id: int,
     root: Path,
+    frames: bool = False,
     matches_fetcher: MatchFetcher | None = None,
     events_fetcher: EventFetcher | None = None,
     lineups_fetcher: LineupFetcher | None = None,
+    frames_fetcher: FrameFetcher | None = None,
     workers: int = 6,
 ) -> ExtractResult:
     client = StatsBombClient()
     fetch_matches = matches_fetcher or client.matches
     fetch_events = events_fetcher or client.events
     fetch_lineups = lineups_fetcher or client.lineups
+    fetch_frames = frames_fetcher or client.frames
 
     matches_file = matches_path(root, competition_key)
     event_files = events_dir(root, competition_key)
@@ -116,11 +133,26 @@ def extract_competition(
             flush=True,
         )
         _fetch_many(missing_lineups, lineup_files, fetch_lineups, workers, label="lineups")
+    missing_frames: list[int] = []
+    if frames:
+        frame_files = frames_dir(root, competition_key)
+        frame_files.mkdir(parents=True, exist_ok=True)
+        missing_frames = [
+            match_id for match_id in match_ids if not _cache_file(frame_files, match_id).exists()
+        ]
+        if missing_frames:
+            print(
+                f"fetching {len(missing_frames)} freeze-frame files "
+                f"({len(match_ids) - len(missing_frames)} already cached)",
+                flush=True,
+            )
+            _fetch_many(missing_frames, frame_files, fetch_frames, workers, label="frames")
     return ExtractResult(
         match_count=len(match_ids),
         matches_http=matches_http,
         event_http_fetches=len(missing_events),
         lineup_http_fetches=len(missing_lineups),
+        frame_http_fetches=len(missing_frames),
     )
 
 

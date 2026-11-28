@@ -141,3 +141,17 @@ Fullbacks are not the cross group in the same way. Their chances are 31% crosses
 Defensive midfielders are still on the lower-quality side (45% under 0.05 xG, median xA 0.054, 10 players), and wingers are the higher-quality side (27% under 0.05 xG, median xA 0.085). The Premier League gap was wider: 61% and 0.036 xG for defensive midfielders. Ten players is a thin group.
 
 No player in a group of 20 or more met the flattered or hidden rule here either. That check had little room to find anyone, because most positions were merged before it ran.
+
+## Line-breaking passes, 360
+
+World Cup 2022 (64 matches), Euro 2020 (51), and Euro 2024 (51), pooled. A tournament does not give a player 900 minutes, so this is a count of passes, not a player-season correlation, and it is not mixed into the league results.
+
+A line-breaking pass is a completed pass that bypasses at least two opponents and ends in the final third (x ≥ 80 on the 120-yard pitch). An opponent counts when their x sits strictly between the pass start and the pass end and they appear in the freeze frame, including the goalkeeper. Teammates and the passer do not count. A player the camera did not see is not treated as absent.
+
+147,507 completed passes. 125,022 of them had a freeze frame. 232 of those had no lineup spell and stay out of the position split. 4,958 were goalkeeper passes and stay out too. 119,832 outfield passes remain.
+
+Of those, 20,968 were line-breaking, and 1,714 became a chance created: 8.2%. Other completed passes that ended in the final third without breaking a line became a chance created 7.9% of the time (737 of 9,299). The three tournaments agree: 8.0% against 7.4% at the World Cup, 8.1% against 8.2% at Euro 2020, 8.4% against 8.3% at Euro 2024.
+
+The position of the passer moves the rate. Centre-backs 3.5% (109 of 3,073), fullbacks 7.4% (358 of 4,847), defensive midfielders 5.9% (236 of 4,006), central midfielders 8.3% (197 of 2,385), attacking midfielders 10.9% (166 of 1,516), wingers 12.3% (409 of 3,329), strikers 13.2% (239 of 1,812). The passes that reached the final third without breaking a line follow the same order, from 4.1% for centre-backs to 12.8% for strikers.
+
+The receiver of a line-breaking pass is 9.5 yards from the nearest visible opponent. The receiver of another final-third pass is 7.9 yards away. Breaking the line does not find a closer shot, and it does not make the pass the last one before a shot. Ending in the final third, and who plays the pass, already account for the chance.

@@ -33,3 +33,8 @@ receiver:
   # A receiver's shot rate is only used once they have this many receptions
   # in the box, so one touch cannot define it.
   min_receptions: 20
+frames:
+  # Opponents whose x sits strictly between the pass start and the pass end.
+  # The pass also has to finish in the final third of the 120-yard pitch.
+  defenders_bypassed: 2
+  final_third_x: 80

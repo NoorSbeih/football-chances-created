@@ -20,6 +20,7 @@ SQL_FILES = (
     "staging/04_sca.sql",
     "staging/05_possessions.sql",
     "staging/06_progressions.sql",
+    "staging/07_pass_frames.sql",
 )
 
 
@@ -74,7 +75,9 @@ def apply_definitions(connection: duckdb.DuckDBPyConnection) -> None:
             ?::INTEGER AS sca_actions_before_shot,
             ?::BOOLEAN AS sca_count_carries,
             ?::DOUBLE AS pitch_length,
-            ?::DOUBLE AS pitch_width
+            ?::DOUBLE AS pitch_width,
+            ?::INTEGER AS line_break_defenders,
+            ?::DOUBLE AS final_third_x
         """,
         [
             study.low_quality_xg,
@@ -86,6 +89,8 @@ def apply_definitions(connection: duckdb.DuckDBPyConnection) -> None:
             study.sca_count_carries,
             study.xt_pitch_length,
             study.xt_pitch_width,
+            study.line_break_defenders,
+            study.final_third_x,
         ],
     )
     connection.execute("CREATE OR REPLACE TABLE staging.dead_ball_types (pass_type VARCHAR)")
@@ -114,9 +119,57 @@ def apply_definitions(connection: duckdb.DuckDBPyConnection) -> None:
 
 def run_sql(connection: duckdb.DuckDBPyConnection, sql_root: Path) -> None:
     for relative in SQL_FILES:
+        if relative.endswith("07_pass_frames.sql") and not _freeze_frames_exist(connection):
+            _empty_pass_frames(connection)
+            continue
         script = (sql_root / relative).read_text(encoding="utf-8")
         for statement in _statements(script):
             connection.execute(statement)
+
+
+def _freeze_frames_exist(connection: duckdb.DuckDBPyConnection) -> bool:
+    row = connection.execute(
+        """
+        SELECT count(*)
+        FROM information_schema.tables
+        WHERE table_schema = 'raw' AND table_name = 'freeze_frames'
+        """
+    ).fetchone()
+    return int(row[0]) > 0
+
+
+def _empty_pass_frames(connection: duckdb.DuckDBPyConnection) -> None:
+    connection.execute(
+        """
+        CREATE OR REPLACE TABLE staging.pass_frames (
+            competition_key VARCHAR,
+            match_id BIGINT,
+            pass_id VARCHAR,
+            player_id BIGINT,
+            group_key VARCHAR,
+            excluded BOOLEAN,
+            start_x DOUBLE,
+            start_y DOUBLE,
+            end_x DOUBLE,
+            end_y DOUBLE,
+            defenders_bypassed INTEGER,
+            receiver_space DOUBLE,
+            visible_opponents INTEGER,
+            is_key_pass BOOLEAN,
+            final_third BOOLEAN,
+            line_breaking BOOLEAN
+        )
+        """
+    )
+    connection.execute(
+        """
+        CREATE OR REPLACE TABLE staging.pass_frame_coverage (
+            competition_key VARCHAR,
+            completed_passes BIGINT,
+            framed_passes BIGINT
+        )
+        """
+    )
 
 
 def transform(

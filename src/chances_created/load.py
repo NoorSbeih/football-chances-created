@@ -5,7 +5,7 @@ from pathlib import Path
 
 import duckdb
 
-from chances_created.config import database_path, events_dir, lineups_dir, matches_path
+from chances_created.config import database_path, events_dir, frames_dir, lineups_dir, matches_path
 
 
 @dataclass(frozen=True)
@@ -13,6 +13,7 @@ class LoadResult:
     match_count: int
     event_count: int
     lineup_count: int
+    frame_count: int
     database: Path
 
 
@@ -53,6 +54,22 @@ def load_raw(competition_key: str, root: Path) -> LoadResult:
             f"'{key_sql}' AS competition_key FROM read_parquet("
             f"'{_sql_path(lineup_folder / '*.parquet')}', union_by_name=true)",
         )
+        frame_folder = frames_dir(root, competition_key)
+        frame_files = sorted(frame_folder.glob("*.parquet")) if frame_folder.exists() else []
+        if frame_files:
+            _replace_competition(
+                connection,
+                "freeze_frames",
+                "SELECT *, "
+                f"'{key_sql}' AS competition_key FROM read_parquet("
+                f"'{_sql_path(frame_folder / '*.parquet')}', union_by_name=true)",
+            )
+        frame_count = 0
+        if _table_exists(connection, "freeze_frames"):
+            frame_count = connection.execute(
+                "SELECT count(*) FROM raw.freeze_frames WHERE competition_key = ?",
+                [competition_key],
+            ).fetchone()[0]
         match_count, event_count, lineup_count = connection.execute(
             """
             SELECT
@@ -68,6 +85,7 @@ def load_raw(competition_key: str, root: Path) -> LoadResult:
         match_count=int(match_count),
         event_count=int(event_count),
         lineup_count=int(lineup_count),
+        frame_count=int(frame_count),
         database=database,
     )
 

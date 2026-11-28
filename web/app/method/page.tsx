@@ -1,6 +1,6 @@
 import { Pitch } from "@/components/pitch";
 import { count, pct } from "@/lib/format";
-import { loadGrid, loadStudy } from "@/lib/load";
+import { loadFrames, loadGrid, loadStudy } from "@/lib/load";
 
 export const metadata = {
   title: "Method · Chances created",
@@ -9,6 +9,7 @@ export const metadata = {
 export default function MethodPage() {
   const study = loadStudy();
   const thresholds = study.thresholds;
+  const frames = loadFrames();
   const premier = loadGrid("pl2015");
   const wsl = loadGrid("wsl2020");
   const premierName = study.samples.pl2015?.name ?? "Premier League 2015/16";
@@ -29,8 +30,8 @@ export default function MethodPage() {
           {premierName} is the main sample because it is the only full men’s league season in the
           StatsBomb open data. {wslName} is the replication, a second full league season. La Liga,
           the Bundesliga, and Ligue 1 seasons in the open data are one club’s matches, so they are
-          not used. World Cup 2022, Euro 2020, and Euro 2024 are reserved for the freeze-frame
-          question. They are small samples per player.
+          not used. World Cup 2022, Euro 2020, and Euro 2024 are the freeze-frame sample. They are
+          pooled, and they are not mixed into the league correlations.
         </p>
       </section>
 
@@ -114,6 +115,20 @@ export default function MethodPage() {
             <Pitch grid={wsl} />
           </section>
         ) : null}
+      </section>
+
+      <section className="question">
+        <h2>Freeze frames</h2>
+        <p className="measure">
+          A line-breaking pass is a completed pass that bypasses at least{" "}
+          {count(frames?.line_break_defenders ?? 2)} opponents and ends at or beyond x ={" "}
+          {count(frames?.final_third_x ?? 80)} on the 120-yard pitch. An opponent counts when their
+          x sits strictly between the pass start and the pass end, and they are in the freeze
+          frame. That includes the goalkeeper. It does not include teammates or the passer. A
+          player the camera did not see is not treated as absent, and passes with no frame are
+          left out of the rate. The question is how often that pass is a chance created, set
+          against other completed passes that end in the final third.
+        </p>
       </section>
 
       <section className="question">

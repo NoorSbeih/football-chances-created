@@ -59,3 +59,5 @@ def test_study_thresholds_are_the_locked_ones() -> None:
     assert study.xt_min_actions == 100
     assert study.bootstrap_draws == 2000
     assert study.receiver_min_receptions == 20
+    assert study.line_break_defenders == 2
+    assert study.final_third_x == 80

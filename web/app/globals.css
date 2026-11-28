@@ -338,6 +338,16 @@ table.data th {
   font-weight: 500;
 }
 
+table.data.wide {
+  width: max-content;
+  min-width: 100%;
+}
+
+table.data.wide th,
+table.data.wide td {
+  white-space: nowrap;
+}
+
 details {
   margin-top: calc(var(--space) * 2);
 }

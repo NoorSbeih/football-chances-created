@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 
-import type { GridFile, PositionFile, Profile, StudyFile } from "./types";
+import type { FramesFile, GridFile, PositionFile, Profile, StudyFile } from "./types";
 
 const dataRoot = path.join(process.cwd(), "public", "data");
 
@@ -15,6 +15,12 @@ export function loadPosition(sample: string, group: string): PositionFile {
 
 export function loadProfile(sample: string, id: string): Profile {
   return readJson<Profile>(path.join(dataRoot, "players", sample, `${id}.json`));
+}
+
+export function loadFrames(): FramesFile | null {
+  const file = path.join(dataRoot, "frames.json");
+  if (!fs.existsSync(file)) return null;
+  return readJson<FramesFile>(file);
 }
 
 export function loadGrid(sample: string): GridFile | null {

@@ -9,6 +9,7 @@ from chances_created.analysis import analyse
 from chances_created.config import ROOT, ConfigError, get_competition
 from chances_created.export import export_competition
 from chances_created.extract import extract_competition
+from chances_created.frames import write_frames
 from chances_created.inspect import connect, key_pass_link
 from chances_created.load import load_raw
 from chances_created.transform import format_summary, transform
@@ -16,18 +17,22 @@ from chances_created.xt import fit_competition
 
 
 @task(name="extract")
-def extract_task(competition_key: str, competition_id: int, season_id: int) -> dict:
+def extract_task(
+    competition_key: str, competition_id: int, season_id: int, frames: bool = False
+) -> dict:
     result = extract_competition(
         competition_key=competition_key,
         competition_id=competition_id,
         season_id=season_id,
         root=ROOT,
+        frames=frames,
     )
     return {
         "match_count": result.match_count,
         "matches_http": result.matches_http,
         "event_http_fetches": result.event_http_fetches,
         "lineup_http_fetches": result.lineup_http_fetches,
+        "frame_http_fetches": result.frame_http_fetches,
         "from_cache": result.from_cache,
     }
 
@@ -44,6 +49,7 @@ def load_task(competition_key: str) -> dict:
         "match_count": result.match_count,
         "event_count": result.event_count,
         "lineup_count": result.lineup_count,
+        "frame_count": result.frame_count,
         "database": Path(relative).as_posix(),
     }
 
@@ -108,12 +114,13 @@ def build_flow(competition: str = "pl2015") -> None:
     except ConfigError as exc:
         print(str(exc), file=sys.stderr)
         raise SystemExit(2) from exc
-    extracted = extract_task(spec.key, spec.competition_id, spec.season_id)
+    extracted = extract_task(spec.key, spec.competition_id, spec.season_id, spec.frames)
     loaded = load_task(spec.key)
     report = inspect_task(spec.key)
     if not report["one_to_one"]:
         raise SystemExit("key-pass link is not one-to-one")
     built = transform_task(spec.key)
+    frames = write_frames(ROOT)
     threat = xt_task(spec.key)
     cache = "cache hit, skipped HTTP" if extracted["from_cache"] else "fetched from StatsBomb"
     print(
@@ -122,11 +129,13 @@ def build_flow(competition: str = "pl2015") -> None:
     print(
         f"extract: {cache}, {extracted['match_count']} matches, "
         f"{extracted['event_http_fetches']} event files, "
-        f"{extracted['lineup_http_fetches']} lineup files"
+        f"{extracted['lineup_http_fetches']} lineup files, "
+        f"{extracted['frame_http_fetches']} freeze-frame files"
     )
     print(f"raw.matches: {loaded['match_count']}")
     print(f"raw.events: {loaded['event_count']}")
     print(f"raw.lineups: {loaded['lineup_count']}")
+    print(f"raw.freeze_frames: {loaded['frame_count']}")
     print(f"duckdb: {loaded['database']}")
     print(
         "key-pass link: one-to-one, "
@@ -134,6 +143,8 @@ def build_flow(competition: str = "pl2015") -> None:
         f"{report['shots_with_key_pass']} shots with a key pass"
     )
     print(built["text"])
+    if frames is not None:
+        print(frames.text)
     print(threat["text"])
     if built["penalty_links"]:
         raise SystemExit("a key pass links to a penalty")
