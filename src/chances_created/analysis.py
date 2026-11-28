@@ -840,9 +840,7 @@ def _reliability_lines(frame: pd.DataFrame) -> list[str]:
         for record in part.itertuples(index=False):
             lines.append(
                 f"    {record.metric} split {_num(record.split_r, 2)} corrected "
-                + _fmt_interval(
-                    record.spearman_brown, record.ci_low, record.ci_high, int(record.n)
-                )
+                + _fmt_interval(record.spearman_brown, record.ci_low, record.ci_high, int(record.n))
             )
     return lines
 
