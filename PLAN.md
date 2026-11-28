@@ -207,7 +207,7 @@ What not to claim:
 | Warehouse | **DuckDB**, SQL in `sql/`, layers `raw` → `staging` → `marts` |
 | Model | numpy for xT. `scipy` and `statsmodels` for correlations, bootstrap, and the random-intercept model. No scikit-learn needed |
 | Orchestration | **Prefect 2.x**: extract → load → transform → fit xT → analyse → export |
-| Serving | **No API.** JSON in `web/public/data/`. Static Next.js (App Router, TypeScript) on Vercel |
+| Serving | **No API.** JSON in `web/public/data/`. Static Next.js (App Router, TypeScript) on GitHub Pages, deployed by GitHub Actions |
 | Charts | SVG only, written by hand, no chart library. Same as the other repos |
 | CI | GitHub Actions: ruff, pytest, `next lint`, `next build` |
 
@@ -400,7 +400,7 @@ The six views. Browser check at desktop and phone width. README with the claim, 
 |---|---|
 | StatsBomb open data | Free |
 | Compute | Your laptop. DuckDB handles 1.3M events in seconds |
-| Vercel Hobby | Free |
+| GitHub Pages | Free |
 | GitHub Actions (public repo) | Free |
 | **Total** | **$0** |
 
@@ -424,16 +424,16 @@ The only cost is time: about 80–100 hours.
 
 ## Definition of done (v1)
 
-- [ ] Public repo, MIT licence, method-first README
-- [ ] PL 2015/16 and WSL 2020/21 built from events and lineups, minutes and positions from lineup spells
-- [ ] Key passes, xA, SCA, xGChain, xGBuildup, progressive passes, box entries, xT, all tested
-- [ ] xT cross-fitted
-- [ ] Four questions answered per position, with intervals, in `docs/findings.md`
-- [ ] Replication section
-- [ ] The case, positions, profiles, replication, 360, method views, with n visible
-- [ ] CI green
-- [ ] Live Vercel URL
-- [ ] Added to the portfolio
+- [x] Public repo, MIT licence, method-first README
+- [x] PL 2015/16 and WSL 2020/21 built from events and lineups, minutes and positions from lineup spells
+- [x] Key passes, xA, SCA, xGChain, xGBuildup, progressive passes, box entries, xT, all tested
+- [x] xT cross-fitted
+- [x] Four questions answered per position, with intervals, in `docs/findings.md`
+- [x] Replication section
+- [x] The case, positions, profiles, replication, 360, method views, with n visible
+- [x] CI green
+- [x] Live URL (GitHub Pages)
+- [x] Added to the portfolio
 
 ---
 

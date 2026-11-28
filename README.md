@@ -37,6 +37,10 @@ The count agrees with the quality of the same pass, stays put for wide attackers
 
 Women's Super League 2020/21, 131 matches, 138 players. The agreement with xA carries (0.93). League-wide stability carries. The receiver effect carries (26%, 39%, 53% against 23%, 38%, 53%). The team sentence does not: 31% of chances created sits between the 12 clubs. The gap to xGBuildup is smaller, and centre-back instability is too wide an interval to call.
 
+## Line-breaking passes
+
+World Cup 2022, Euro 2020, and Euro 2024, 166 matches, pooled. 125,022 of 147,507 completed passes had a freeze frame. A completed pass that bypasses at least two opponents and ends in the final third becomes a chance created 8.2% of the time (1,714 of 20,968). Other completed passes that end in the final third do it 7.9% of the time (737 of 9,299). Breaking the line does not make the pass the last one before a shot. Who plays it matters more: centre-backs 3.5%, strikers 13.2%.
+
 ## Data
 
 | Sample | Role | Why |
