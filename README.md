@@ -4,6 +4,8 @@ Chances created counts the last pass before a shot. This study rebuilds Premier 
 
 Read it at [noorsbeih.github.io/football-chances-created](https://noorsbeih.github.io/football-chances-created/). The written answers, with every interval, are in [docs/findings.md](docs/findings.md).
 
+![The case, the fullbacks chart, a player profile, and the replication](docs/site.gif)
+
 Built by Noor Sbeih. MIT licence. The data is free.
 
 ## The chain
